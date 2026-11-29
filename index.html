@@ -43,8 +43,8 @@
    "applicationCategory": "MultimediaApplication",
    "applicationSubCategory": "Audio plug-in (VST3, AU)",
    "operatingSystem": "Windows 10, Windows 11, macOS 11 or later",
-   "softwareVersion": "1.15.0",
-   "description": "Palm Life is an 80s reverb plug-in by NightFin: lush hi-fi reverb, VHS tape ageing with tape, VHS or TV hiss, chorus, phaser, auto-pan, two LFOs you can draw yourself, a live spectrum and a Rewind button, with 48 presets. VST3 and AU for Windows and Mac.",
+   "softwareVersion": "1.15.1",
+   "description": "Palm Life is an 80s reverb plug-in by NightFin: lush hi-fi reverb, VHS tape ageing with tape, VHS or TV hiss, chorus, phaser, auto-pan, two LFOs you can draw yourself, a live spectrum and a Rewind button, with 64 presets. VST3 and AU for Windows and Mac.",
    "image": "https://nightfinaudio.com/assets/img/og.jpg?v=114",
    "screenshot": "https://nightfinaudio.com/assets/img/pl114-sunset-1560.webp",
    "url": "https://nightfinaudio.com/",
@@ -362,6 +362,7 @@ img, video { max-width: 100%; }
 .pcat h3 i { width: 10px; height: 10px; border-radius: 3px; } .pcat h3 span { color: var(--dim); font-weight: 500; }
 .pcat ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
 .pcat li { font-size: 14.5px; color: var(--dim); } .pcat li b { display: block; color: var(--ink); font-weight: 500; }
+.pcat .pnew { font: 600 10px var(--body); font-style: normal; letter-spacing: .12em; color: var(--vfd); border: 1px solid currentColor; border-radius: 4px; padding: 1px 5px; margin-left: 6px; vertical-align: 2px; opacity: .9; }
 .secret { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 16px 40px; align-items: center; justify-content: space-between; padding: 26px 30px; border-radius: 18px; border: 1px dashed rgba(var(--vfd-rgb),.35); background: rgba(var(--vfd-rgb),.03); }
 .secret h3 { margin: 0; font: 30px var(--osd); font-weight: 400; color: var(--vfd); }
 .secret p { margin: 6px 0 0; color: var(--ink-2); max-width: 620px; }
@@ -655,8 +656,8 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
           <div class="fp-get">
             <p class="intro"><strong style="color:#fff">Free for good.</strong> No licence key, no card, no account. It comes in the Palm Life download, ticked in the installer.</p>
             <div class="fp-dl">
-              <a class="btn acc orb-win" href="https://raw.githubusercontent.com/NightfinAudio/palm-life-updates/main/builds/PalmLife-1.15.0-Windows.zip">Download for Windows</a>
-              <a class="btn ghost orb-mac" href="https://raw.githubusercontent.com/NightfinAudio/palm-life-updates/main/builds/PalmLife-1.15.0-Mac.zip">Download for Mac</a>
+              <a class="btn acc orb-win" href="https://raw.githubusercontent.com/NightfinAudio/palm-life-updates/main/builds/PalmLife-1.15.1-Windows.zip">Download for Windows</a>
+              <a class="btn ghost orb-mac" href="https://raw.githubusercontent.com/NightfinAudio/palm-life-updates/main/builds/PalmLife-1.15.1-Mac.zip">Download for Mac</a>
             </div>
             <p class="small" style="margin-top:14px">After installing, rescan plug-ins and add Orbit (by NightFin) to a track.</p>
           </div>
@@ -695,30 +696,33 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
   <section class="ch" id="presets" aria-labelledby="presets-title">
     <div class="wrap">
       <p class="ch-k">PRESETS</p>
-      <h2 id="presets-title">48 sounds, sorted by what you're making.</h2>
-      <p class="intro">Every preset plays at about the same volume as your dry sound, so you can compare them fairly.</p>
+      <h2 id="presets-title">64 sounds, sorted by what you're making.</h2>
+      <p class="intro">Every preset plays at about the same volume as your dry sound, so you can compare them fairly. New in 1.15.1: 16 presets for the new Hall, Plate, Room and Chamber, marked NEW.</p>
       <details class="presets-box">
-        <summary>All 48 factory presets <span>LIST</span></summary>
+        <summary>All 64 factory presets <span>LIST</span></summary>
         <div class="presets">
     <div class="pcat">
-      <h3><i style="background:var(--vfd)" aria-hidden="true"></i>START HERE <span>3</span></h3>
+      <h3><i style="background:var(--vfd)" aria-hidden="true"></i>START HERE <span>4</span></h3>
       <ul>
         <li><b>Init</b>A blank tape. Start here.</li>
         <li><b>Miami Nights</b>The Palm Life sound. Try it first.</li>
         <li><b>Sunset Drive</b>A warm all-rounder for anything.</li>
+        <li><b>Steel Plate 86 <em class="pnew">NEW</em></b>The new Plate: bright zing, smooth tail.</li>
       </ul>
     </div>
     <div class="pcat">
-      <h3><i style="background:var(--flamingo)" aria-hidden="true"></i>VOCALS <span>4</span></h3>
+      <h3><i style="background:var(--flamingo)" aria-hidden="true"></i>VOCALS <span>6</span></h3>
       <ul>
         <li><b>Lead Vocal Halo</b>Pre-delay keeps the words upfront.</li>
         <li><b>Backing Vox Haze</b>Pushes harmonies back in the room.</li>
         <li><b>Slow Jam Ballad</b>R&amp;B ballad. Ride the Duck knob.</li>
         <li><b>Whisper Booth</b>Small and close. Spoken word.</li>
+        <li><b>Plate Vocal Sheen <em class="pnew">NEW</em></b>A classic vocal plate. Words stay clear.</li>
+        <li><b>Back Of The Hall <em class="pnew">NEW</em></b>Singer on stage, you at the back.</li>
       </ul>
     </div>
     <div class="pcat">
-      <h3><i style="background:var(--lilac)" aria-hidden="true"></i>KEYS &amp; SYNTHS <span>6</span></h3>
+      <h3><i style="background:var(--lilac)" aria-hidden="true"></i>KEYS &amp; SYNTHS <span>9</span></h3>
       <ul>
         <li><b>Neon Hall</b>A twelve second wash. Pads love it.</li>
         <li><b>Pastel Plate</b>Bright and short. Great on keys.</li>
@@ -726,27 +730,35 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
         <li><b>Pad Bloom</b>Turns one chord into a whole sky.</li>
         <li><b>Arp Over Ocean</b>Ducked, so fast arps stay tight.</li>
         <li><b>Lead Chase</b>Big lead that still cuts through.</li>
+        <li><b>Cathedral Pad <em class="pnew">NEW</em></b>A huge hall that swells in slowly.</li>
+        <li><b>Electric Piano Plate <em class="pnew">NEW</em></b>Glassy keys with a splash on every note.</li>
+        <li><b>Left Of The Stage <em class="pnew">NEW</em></b>Lead synth from near the left wall.</li>
       </ul>
     </div>
     <div class="pcat">
-      <h3><i style="background:var(--sand)" aria-hidden="true"></i>DRUMS <span>4</span></h3>
+      <h3><i style="background:var(--sand)" aria-hidden="true"></i>DRUMS <span>7</span></h3>
       <ul>
         <li><b>Big Gated Snare</b>The 80s snare. Use it on a send.</li>
         <li><b>Tom Fill Thunder</b>Huge toms that stop on a dime.</li>
         <li><b>Clap Sparkle</b>Short gated shine for claps.</li>
         <li><b>Drum Room 1985</b>A tight room for the whole kit.</li>
+        <li><b>Chamber Snare <em class="pnew">NEW</em></b>A tight, warm chamber. Snares and claps.</li>
+        <li><b>Gated Plate Snare <em class="pnew">NEW</em></b>The gated snare, on a splashy plate.</li>
+        <li><b>Live Room Kit <em class="pnew">NEW</em></b>Hard walls. Puts a kit in a real room.</li>
       </ul>
     </div>
     <div class="pcat">
-      <h3><i style="background:var(--seafoam)" aria-hidden="true"></i>GUITAR, BASS &amp; SAX <span>3</span></h3>
+      <h3><i style="background:var(--seafoam)" aria-hidden="true"></i>GUITAR, BASS &amp; SAX <span>5</span></h3>
       <ul>
         <li><b>Clean Chorus Gtr</b>Shimmering clean guitar, Vice era.</li>
         <li><b>Fretless Fog</b>Dark and low. Keeps bass tight.</li>
         <li><b>Sax On The Roof</b>For that rooftop sax solo.</li>
+        <li><b>Sax In The Corner <em class="pnew">NEW</em></b>Sax in a small club, from the right.</li>
+        <li><b>Chamber Chorus Gtr <em class="pnew">NEW</em></b>Clean chorus guitar in a warm chamber.</li>
       </ul>
     </div>
     <div class="pcat">
-      <h3><i style="background:#b9a58c" aria-hidden="true"></i>TAPE &amp; LO-FI <span>8</span></h3>
+      <h3><i style="background:#b9a58c" aria-hidden="true"></i>TAPE &amp; LO-FI <span>9</span></h3>
       <ul>
         <li><b>Rewind 1986</b>Heavy VHS. Hit play on a memory.</li>
         <li><b>Worn Tape Memory</b>Played a thousand times. Dropouts.</li>
@@ -756,6 +768,7 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
         <li><b>Empty Mall 1989</b>Vaporwave. A mall after closing.</li>
         <li><b>Beach Walkman</b>Lo-fi tape on cheap headphones.</li>
         <li><b>Clean Tape Glue</b>Just a touch of tape. Try a bus.</li>
+        <li><b>Chamber On Cassette <em class="pnew">NEW</em></b>An echo chamber, bounced to an old tape.</li>
       </ul>
     </div>
     <div class="pcat">
@@ -774,26 +787,31 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
       </ul>
     </div>
     <div class="pcat">
-      <h3><i style="background:#f3a76c" aria-hidden="true"></i>ROOMS <span>5</span></h3>
+      <h3><i style="background:#f3a76c" aria-hidden="true"></i>ROOMS <span>8</span></h3>
       <ul>
         <li><b>Tiled Bathroom</b>Small, bright and tiled. Shower vocals.</li>
-        <li><b>Outside The Club</b>The party&#x27;s on the other side of the wall.</li>
-        <li><b>Under The Bleachers</b>Prom night. The music&#x27;s out there.</li>
+        <li><b>Outside The Club</b>The party&#39;s on the other side of the wall.</li>
+        <li><b>Under The Bleachers</b>Prom night. The music&#39;s out there.</li>
         <li><b>Empty Gymnasium</b>Squeaky floors, big hard echo.</li>
         <li><b>Concrete Stairwell</b>Hard and ringing. Try it on claps.</li>
+        <li><b>Wood Live Room <em class="pnew">NEW</em></b>Soft wooden walls. Natural on anything.</li>
+        <li><b>Echo Chamber 1984 <em class="pnew">NEW</em></b>A studio echo chamber, like old records.</li>
+        <li><b>Front Row Seat <em class="pnew">NEW</em></b>A hall heard from right by the stage.</li>
       </ul>
     </div>
     <div class="pcat">
-      <h3><i style="background:#a184ff" aria-hidden="true"></i>LUSH <span>5</span></h3>
+      <h3><i style="background:#a184ff" aria-hidden="true"></i>LUSH <span>7</span></h3>
       <ul>
         <li><b>Silk Chorus Vocal</b>Dimension chorus: wide, never wobbly.</li>
         <li><b>String Machine Sky</b>Ensemble shimmer on a big hall.</li>
         <li><b>Phase Shift 1987</b>A slow phaser sweep with tape wear.</li>
         <li><b>Liquid Guitar</b>Chorus and phaser together. Clean gtr.</li>
+        <li><b>Piano Lounge</b>Warm chorus on a soft room. Made for keys.</li>
         <li><b>Dream Sequence</b>Nostalgia up, the tail swirls.</li>
+        <li><b>Splash And Shimmer <em class="pnew">NEW</em></b>Full SPLASH plate and chorus. Sheen.</li>
       </ul>
     </div>
-  </div>
+        </div>
       </details>
       <div class="secret">
         <div><h3>AFTER HOURS</h3><p>There are more controls on the faceplate than you can see, and three presets that only appear once you've found them. Find them, and the night gets longer.</p></div>
@@ -830,10 +848,10 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
             <li><b>Make something.</b> After 14 days it drops out for a moment every 45 seconds until you buy.</li>
           </ol>
           <div class="dl">
-            <a class="btn ghost dl-win" href="https://raw.githubusercontent.com/NightfinAudio/palm-life-updates/main/builds/PalmLife-1.15.0-Windows.zip">Download for Windows</a>
-            <a class="btn ghost dl-mac" href="https://raw.githubusercontent.com/NightfinAudio/palm-life-updates/main/builds/PalmLife-1.15.0-Mac.zip">Download for Mac</a>
+            <a class="btn ghost dl-win" href="https://raw.githubusercontent.com/NightfinAudio/palm-life-updates/main/builds/PalmLife-1.15.1-Windows.zip">Download for Windows</a>
+            <a class="btn ghost dl-mac" href="https://raw.githubusercontent.com/NightfinAudio/palm-life-updates/main/builds/PalmLife-1.15.1-Mac.zip">Download for Mac</a>
           </div>
-          <p class="small" style="margin-top:14px"><span class="dl-version">Version 1.15.0</span> · about 20 MB · no card, no account · includes Orbit and NightRoll, free for good</p>
+          <p class="small" style="margin-top:14px"><span class="dl-version">Version 1.15.1</span> · about 20 MB · no card, no account · includes Orbit and NightRoll, free for good</p>
         </div>
         <div class="panel paybox">
           <p class="k launch-only">LAUNCH PRICE</p>
@@ -841,11 +859,11 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
           <p class="alt-price price-alt">$19.99 in the US</p>
           <p class="was launch-only">Normally <span class="price-normal">£19.99 / $26.99</span>. <span class="days-left">Launch price until 7 December.</span></p>
           <a class="btn solid" href="https://buy.polar.sh/polar_cl_Z6hWW8wcBNTjCknXiNJwFevRMqq932W9D2WHH42jSv4">Buy Palm Life</a>
-          <p class="small" style="margin-top:14px">Secure checkout by Polar. VAT handled at checkout. Already trying it? Your key unlocks the copy you have.</p>
+          <p class="small" style="margin-top:14px">Secure checkout by Polar. VAT handled at checkout. Try it free first: there are no refunds. Already trying it? Your key unlocks the copy you have.</p>
           <ul class="specs">
             <li>Windows 10/11 (64-bit): VST3 and standalone app</li>
             <li>macOS 11 or later, Apple Silicon and Intel: AU, VST3 and standalone</li>
-            <li>48 factory presets, unlimited of your own</li>
+            <li>64 factory presets, unlimited of your own</li>
             <li>A licence for up to 3 computers, free 1.x updates</li>
             <li>Orbit 3D panner included (free for everyone anyway)</li>
           </ul>
@@ -868,7 +886,7 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
         <details><summary>Is there a Mac version?</summary><p>Yes. The same licence works on Windows and Mac. Double-click Palm Life Installer. If your Mac says it can’t verify the developer, open System Settings, then Privacy &amp; Security, and click Open Anyway.</p></details>
         <details><summary>Moving to a new computer?</summary><p>In Palm Life click LICENCE, then DEACTIVATE, and register on the new one. You can also free up computers from your customer portal.</p></details>
         <details><summary>Something not working?</summary><p>Tell NightFin with the <a href="#support">support form</a>: what happened, your computer and DAW, and a screenshot if you can. Problems, questions and ideas are all welcome.</p></details>
-        <details><summary>Can I get a refund?</summary><p>Full refund within 14 days if Palm Life doesn’t work on your system. Email <a href="mailto:palmlifesupport@gmail.com">palmlifesupport@gmail.com</a>. Refunded licence keys are deactivated.</p></details>
+        <details><summary>Can I get a refund?</summary><p>No. Palm Life is try before you buy: the full plug-in is free for 14 days, so you can check it works on your system and in your DAW before you pay. Please try it first. If something isn’t working after you’ve bought it, email <a href="mailto:palmlifesupport@gmail.com">palmlifesupport@gmail.com</a> and NightFin will help you sort it out.</p></details>
       </div>
     </div>
   </section>
