@@ -151,7 +151,7 @@
 @font-face { font-family: "VT323"; src: url(assets/fonts/vt323-latin-400-normal.woff2) format("woff2"); font-display: swap; }
 
 :root {
-  --night: #0c0d24; --card: #12132e; --card-2: #17183a; --line: #25274a; --line-2: #34376a;
+  --night: #06050b; --card: #0d0b15; --card-2: #110e1b; --line: #211d2d; --line-2: #2f2a3d;
   --ink: #f1ecf4; --ink-2: #b3acc0; --dim: #7b7489; --sun: #f6a06a; --sun-2: #ffc596; --vfd: #86f5df; --vfd-rgb: 134,245,223;
   --sunset: #f3a76c; --flamingo: #ee9d95; --seafoam: #83cdb8; --sand: #f0c27a; --lilac: #c9bbf6;
   --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -169,7 +169,7 @@ img, video { max-width: 100%; }
 :focus-visible { outline: 2px solid var(--vfd); outline-offset: 3px; border-radius: 6px; }
 
 /* ---- header ---- */
-.top { position: sticky; top: 0; z-index: 30; background: rgba(12,13,36,.92); border-bottom: 1px solid rgba(255,255,255,.06); }
+.top { position: sticky; top: 0; z-index: 30; background: rgba(6,5,11,.9); border-bottom: 1px solid rgba(255,255,255,.06); }
 .top .wrap { display: flex; align-items: center; gap: 24px; padding-top: 14px; padding-bottom: 14px; }
 .brand { display: flex; align-items: center; gap: 12px; color: var(--ink); }
 .brand span { font-family: var(--logo); font-size: 14px; letter-spacing: .24em; }
@@ -372,38 +372,6 @@ img, video { max-width: 100%; }
 @media (max-width: 760px) { .feats { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 520px) { .feats { grid-template-columns: 1fr; } .newstrip { gap: 10px; } .newstrip li { padding: 14px; font-size: 13.5px; } .newstrip b { font-size: 24px; } }
 
-
-/* ---- 2026 store layout ---- */
-.ch > .wrap > .ch-k, .ch .split .ch-k { display: none; }
-.ch > .wrap > h2, .ch .split h2 { margin-top: 0; }
-.wordmark { margin: 0; font: 400 15px var(--logo); letter-spacing: .32em; text-transform: uppercase; color: var(--sun-2); }
-.hero-facts { margin: 20px 0 0; color: #b8b0cc; font-size: 15px; }
-.hero .newpill { margin-top: 22px; }
-@media (min-width: 1100px) {
-  .hero-grid { position: relative; max-width: 1440px; margin: 0 auto; padding: 56px 40px 0; display: grid; grid-template-columns: minmax(0, .78fr) minmax(0, 1.3fr); gap: 48px; align-items: center; }
-  .hero .copy { max-width: none; margin: 0; padding: 0 0 120px; text-align: left; }
-  .hero h1 { font-size: clamp(44px, 4.6vw, 76px); }
-  .hero .lead { margin-left: 0; font-size: 19px; max-width: 520px; }
-  .hero .ctas { justify-content: flex-start; }
-  .hero .stage { max-width: none; margin: 0; padding: calc(var(--sunH) * .62) 0 0; --sunW: min(520px, 36vw); }
-  .hero .horizon, .hero .sea { width: 260vw; }
-  .hero .palm.p1 { left: calc(50% - 33vw); width: min(260px, 18vw); } .hero .palm.p2 { left: calc(50% - 26vw); width: min(160px, 11vw); } .hero .palm.p3 { right: calc(50% - 36vw); width: min(260px, 18vw); }
-  .hero .deck { max-width: 1440px; padding: 0 40px 72px; margin-top: 64px; }
-}
-@media (max-width: 1099px) { .hero-grid { display: block; } }
-/* feature rows: picture and words side by side, alternating */
-.rows { margin-top: 48px; display: flex; flex-direction: column; gap: 72px; }
-.row { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 56px; align-items: center; }
-.row:nth-child(even) .row-pic { order: 2; }
-.row-pic img { display: block; width: 100%; height: auto; border-radius: 16px; box-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 30px 80px rgba(0,0,0,.45); }
-.row h3 { margin: 0; font: 600 clamp(26px, 2.6vw, 36px)/1.1 var(--display); letter-spacing: -.02em; color: #fff; }
-.row p { margin: 14px 0 0; color: var(--ink-2); font-size: 17px; max-width: 520px; }
-.row .knobs { margin-top: 16px; font-size: 14px; color: var(--dim); }
-.also { margin-top: 88px; }
-.also h3 { margin: 0; font: 600 24px var(--display); color: #fff; }
-.also .feats { margin-top: 24px; }
-@media (max-width: 900px) { .row { grid-template-columns: 1fr; gap: 24px; } .row:nth-child(even) .row-pic { order: 0; } }
-
 /* presets */
 .presets-box { margin-top: 36px; border: 1px solid var(--line); border-radius: 18px; background: var(--card); }
 .presets-box summary { cursor: pointer; list-style: none; padding: 22px 26px; display: flex; justify-content: space-between; align-items: center; font: 600 18px var(--display); color: #fff; }
@@ -491,17 +459,14 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
   <section class="hero" id="top" aria-labelledby="hero-title">
     <div class="stars" aria-hidden="true"></div>
 
-    <div class="hero-grid">
     <div class="copy">
-      <p class="wordmark">Palm Life</p>
+      <a class="newpill" href="#spaces"><b>NEW 1.15</b>Five reverb spaces you can tune <span aria-hidden="true">→</span></a>
       <h1 id="hero-title">Reverb that sounds<br class="br-lg"> like a memory.</h1>
       <p class="lead">The sound of NightFin's records, in a plug-in: lush 80s halls, worn videotape and slow stereo drift.</p>
       <div class="ctas">
         <a class="btn solid trial-link" href="#try">Try free for 14 days</a>
-        <a class="btn ghost" href="https://buy.polar.sh/polar_cl_Z6hWW8wcBNTjCknXiNJwFevRMqq932W9D2WHH42jSv4">Buy for <span class="price-now">£14.99 / $19.99</span></a>
+        <a class="btn ghost" href="https://buy.polar.sh/polar_cl_Z6hWW8wcBNTjCknXiNJwFevRMqq932W9D2WHH42jSv4">Buy · <span class="price-now">£14.99 / $19.99</span></a>
       </div>
-      <p class="hero-facts">Windows and Mac, VST3, AU and standalone. Orbit and NightRoll included free.</p>
-      <a class="newpill" href="#spaces"><b>NEW 1.15</b>Five reverb spaces you can tune</a>
     </div>
 
     <div class="stage">
@@ -518,11 +483,10 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
       <figure class="tv">
         <img id="hero-img" src="assets/img/pl115-sunset-1040.webp"
              srcset="assets/img/pl115-sunset-720.webp 720w, assets/img/pl115-sunset-1040.webp 1040w, assets/img/pl115-sunset-1560.webp 1560w, assets/img/pl115-sunset-1950.webp 1950w"
-             sizes="(max-width: 1100px) 94vw, 62vw" width="1950" height="1370" fetchpriority="high" decoding="async"
+             sizes="(max-width: 1180px) 94vw, 1124px" width="1950" height="1370" fetchpriority="high" decoding="async"
              alt="The Palm Life plug-in in its Sunset theme: knobs on a navy-to-orange sky, a glowing display, a cassette window, a reverb tail monitor and a big Nostalgia knob.">
       </figure>
       <p class="toast" role="status" hidden><b>AFTER HOURS</b><span>You found it. There's more on the faceplate than you can see.</span></p>
-    </div>
     </div>
 
     <div class="deck">
@@ -633,6 +597,12 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
     <div class="wrap">
       <p class="ch-k">NEW IN 1.15</p>
       <h2 id="spaces-title">Five spaces. Tune each one.</h2>
+      <ul class="newstrip" aria-label="New in this version">
+        <li><b>5</b><span>reverb spaces, each with its own TUNE knobs</span></li>
+        <li><b>You</b><span>drag yourself around the room to change where you listen</span></li>
+        <li><b>64</b><span>presets, 16 of them new for the new spaces</span></li>
+        <li><b>2&times;</b><span>more WOW at the top of the knob, for properly warped tape</span></li>
+      </ul>
       <div class="spaces">
         <div class="sp-list" role="tablist" aria-label="Reverb spaces">
           <button role="tab" aria-selected="false" data-sp="classic"><b>Classic</b><span>The Palm Life sound you know: wide, shimmering, late-80s digital.</span></button>
@@ -653,44 +623,47 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
 
   <section class="ch" id="inside" aria-labelledby="inside-title">
     <div class="wrap">
-      <h2 id="inside-title">What else it does.</h2>
-      <p class="intro">Four sections, A to D, plus chorus, phaser and two LFOs. New to the sound? Read <a href="guides/80s-reverb-sound/">how to get the 80s reverb sound</a>.</p>
-      <div class="rows">
-        <div class="row">
-          <div class="row-pic"><img src="assets/img/why-tape.webp" width="720" height="450" loading="lazy" decoding="async" alt="The cassette in the AGE section, with its tape counter and play light."></div>
-          <div>
-            <h3>Put it on an old tape.</h3>
-            <p>Wobble, flutter, warm saturation, dropouts and hiss: tape, VHS, or the buzz and whine of an old TV set. Age the whole sound, or only the reverb tail.</p>
-            <p class="knobs">Wow, flutter, warmth, hiss, fade, output</p>
-          </div>
+      <div class="split">
+        <div>
+          <p class="ch-k">INSIDE</p>
+          <h2 id="inside-title">What's inside.</h2>
+          <p class="intro">Four sections, A to D, plus chorus, phaser and two LFOs. VIEW (right) shows how long the reverb rings at every frequency: drag the dots to reshape it. New to the sound? Read <a href="guides/80s-reverb-sound/">how to get the 80s reverb sound</a>.</p>
         </div>
-        <div class="row">
-          <div class="row-pic"><img src="assets/img/why-nostalgia.webp" width="720" height="450" loading="lazy" decoding="async" alt="The big Nostalgia knob."></div>
-          <div>
-            <h3>One knob for the memory.</h3>
-            <p>Nostalgia pushes everything at once towards a lush, faraway sound. Then shape the tail with low and high cut, synced pre-delay and ducking, and blend it all back with Mix.</p>
-            <p class="knobs">Nostalgia, low cut, high cut, pre-delay sync, duck key, mix</p>
-          </div>
-        </div>
-        <div class="row">
-          <div class="row-pic"><img src="assets/img/why-lfo.webp" width="720" height="450" loading="lazy" decoding="async" alt="An LFO set to Sidechain Pump, synced to quarter notes."></div>
-          <div>
-            <h3>Make it move.</h3>
-            <p>Two LFOs move almost any knob: drag a cable onto it. Pick from 17 shapes, from a sidechain pump to a trance gate, or draw your own. Drift pans the sound in time with your song, and chorus and phaser are one button away.</p>
-            <p class="knobs">2 LFOs, 17 shapes, auto pan, chorus, phaser</p>
-          </div>
-        </div>
-        <div class="row">
-          <div class="row-pic"><img src="assets/img/reverb-view-114-920.webp" srcset="assets/img/reverb-view-114-920.webp 920w, assets/img/reverb-view-114-1380.webp 1380w" sizes="(max-width: 900px) 94vw, 640px" width="1380" height="900" loading="lazy" decoding="async" alt="The reverb VIEW: how long the reverb rings at every frequency, with dots you can drag."></div>
-          <div>
-            <h3>See what the reverb is doing.</h3>
-            <p>VIEW shows how long the reverb rings at every frequency, live. Drag the dots to reshape it. The gate shows you when it opens and shuts, for the classic 80s drum sound.</p>
-            <p class="knobs">Size, decay, damping, shimmer, pre-delay, width, amount, duck, gate</p>
-          </div>
-        </div>
+        <img class="shot lift" src="assets/img/reverb-view-114-920.webp" srcset="assets/img/reverb-view-114-920.webp 920w, assets/img/reverb-view-114-1380.webp 1380w" sizes="(max-width: 1100px) 94vw, 680px" width="1380" height="900" loading="lazy" decoding="async" alt="The reverb VIEW: how long the reverb rings at every frequency, with draggable decay and damping dots.">
       </div>
-      <div class="also">
-        <h3>Also in the box</h3>
+      <div class="grid">
+        <article class="mod">
+          <div class="mod-h"><b style="background:var(--flamingo)" aria-hidden="true">A</b><h3>PALM / REVERB</h3></div>
+          <p>The wide, shimmering reverb of late-80s records, in five spaces, from a tight room to a twenty-second wash. Plus the gated 80s drum sound.</p>
+          <p class="controls"><span>Type</span> · <span>Tune</span> · <span>Size</span> · <span>Decay</span> · <span>Damping</span> · <span>Shimmer</span> · <span>Pre-delay</span> · <span>Width</span> · <span>Amount</span> · <span>Duck</span> · <span>Gate: threshold, hold, release</span></p>
+        </article>
+        <article class="mod">
+          <div class="mod-h"><b style="background:var(--seafoam)" aria-hidden="true">B</b><h3>AGE / VHS</h3></div>
+          <p>Puts your sound on an old tape: wobble, flutter, saturation, dropouts, and tape, VHS or TV hiss. On everything or only the reverb.</p>
+          <p class="controls"><span>Wow</span> · <span>Flutter</span> · <span>Warmth</span> · <span>Hiss</span> · <span>Fade</span> · <span>Output</span> · <span>Hiss: Tape / VHS / TV</span></p>
+        </article>
+        <article class="mod">
+          <div class="mod-h"><b style="background:var(--sand)" aria-hidden="true">C</b><h3>DRIFT / AUTO PAN</h3></div>
+          <p>Moves the sound between the speakers, free or locked to your tempo. Or keep the dry sound centred and let only the reverb drift.</p>
+          <p class="controls"><span>Rate</span> · <span>Depth</span> · <span>Sync</span> · <span>Sine / Triangle / Square / Random</span></p>
+        </article>
+        <article class="mod">
+          <div class="mod-h"><b style="background:var(--sunset)" aria-hidden="true">D</b><h3>MASTER</h3></div>
+          <p>The big Nostalgia knob pushes everything towards a faraway memory. Plus tail EQ, synced pre-delay, ducking and a Mix knob.</p>
+          <p class="controls"><span>Nostalgia</span> · <span>Low Cut</span> · <span>High Cut</span> · <span>Pre-delay Sync</span> · <span>Duck Key</span> · <span>Mix</span></p>
+        </article>
+        <article class="mod">
+          <div class="mod-h"><b style="background:var(--vfd)" aria-hidden="true">+</b><h3>CHORUS / PHASER</h3></div>
+          <p>A chorus with three characters and a slow, liquid phaser, on everything or only the reverb.</p>
+          <p class="controls"><span>Chorus</span> · <span>Dimension</span> · <span>Ensemble</span> · <span>Rate</span> · <span>Depth</span> · <span>Feedback</span> · <span>Mix</span></p>
+        </article>
+        <article class="mod">
+          <div class="mod-h"><b style="background:#45e6ff" aria-hidden="true">~</b><h3>LFO / SPECTRUM</h3></div>
+          <p>Two LFOs that move almost any knob: drag a cable onto it. 17 shapes, or draw your own. A live spectrum shows your sound and the reverb.</p>
+          <p class="controls"><span>Drag to a knob</span> · <span>17 shapes</span> · <span>Draw your own</span> · <span>Tempo sync</span> · <span>Depth</span> · <span>Spectrum</span></p>
+        </article>
+      </div>
+
       <ul class="feats">
         <li><strong>Rewind</strong>Hold it: the tape brakes and spins backwards with a VHS squeal.</li>
         <li><strong>Roll the dice</strong>Fresh, musical settings in one click. Padlocks keep what you love.</li>
@@ -702,7 +675,6 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
         <li><strong>Four looks, any size</strong>Studio, Midnight, Sunset or Dusk, from 100% to 200%.</li>
         <li><strong>One-click updates</strong>Click UPDATE NOW and Palm Life installs the new version.</li>
       </ul>
-      </div>
       </div>
     </div>
   </section>
