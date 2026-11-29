@@ -381,6 +381,15 @@ img, video { max-width: 100%; }
 .brand { flex-shrink: 0; white-space: nowrap; }
 @media (max-width: 1500px) { .top nav { gap: 15px; font-size: 19px; } }
 
+.simple116 { margin-top: 64px; display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr); gap: 40px; align-items: center; }
+.simple116 h3 { margin: 0; font: 600 clamp(24px, 2.4vw, 32px)/1.15 var(--display); color: #fff; letter-spacing: -.01em; }
+.simple116 p { margin: 12px 0 0; color: var(--ink-2); font-size: 16.5px; }
+.simple116 ul { margin: 16px 0 0; padding: 0; list-style: none; display: grid; gap: 8px; color: var(--ink-2); font-size: 15.5px; }
+.simple116 ul b { color: #fff; font-weight: 600; }
+.simple116 .s116-small { color: var(--dim); font-size: 14.5px; }
+.s116-shot { margin: 0; } .s116-shot img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid #23262e; box-shadow: 0 30px 80px rgba(0,0,0,.5); }
+@media (max-width: 1000px) { .simple116 { grid-template-columns: 1fr; } .s116-shot { order: -1; } }
+
 /* presets */
 .presets-box { margin-top: 36px; border: 1px solid var(--line); border-radius: 18px; background: var(--card); }
 .presets-box summary { cursor: pointer; list-style: none; padding: 22px 26px; display: flex; justify-content: space-between; align-items: center; font: 600 18px var(--display); color: #fff; }
@@ -469,7 +478,7 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
     <div class="stars" aria-hidden="true"></div>
 
     <div class="copy">
-      <a class="newpill" href="#spaces"><b>NEW 1.15</b>Five reverb spaces you can tune <span aria-hidden="true">→</span></a>
+      <a class="newpill" href="#simple"><b>NEW 1.16</b>A simpler front screen with all five spaces <span aria-hidden="true">→</span></a>
       <h1 id="hero-title">Reverb that sounds<br class="br-lg"> like a memory.</h1>
       <p class="lead">The sound of NightFin's records, in a plug-in: lush 80s halls, worn videotape and slow stereo drift.</p>
       <div class="ctas">
@@ -627,6 +636,24 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
           <figcaption>Pick a space in section A, then click TUNE. The picture follows every knob.</figcaption>
         </figure>
       </div>
+      <div class="simple116" id="simple">
+        <div class="s116-text">
+          <h3>New in 1.16: everything on one screen.</h3>
+          <p>Click SIMPLE and the essentials are right in front of you. Pick a space, then shape it with seven knobs, including one that changes with the space: TONE on Classic, BLOOM on Hall and Chamber, SPLASH on Plate, WALLS on Room.</p>
+          <ul>
+            <li><b>Your space:</b> the room picture, where you can drag yourself around.</li>
+            <li><b>Tape:</b> WOBBLE and HISS right on the front.</li>
+            <li><b>Extras:</b> chorus, phaser and a GATE switch for the big 80s drum sound.</li>
+            <li><b>Dice:</b> the dice on the top bar now picks a space too.</li>
+          </ul>
+          <p class="s116-small">Want every control? Click FULL at any time.</p>
+        </div>
+        <figure class="s116-shot">
+          <img src="assets/img/simple116-1040.webp" srcset="assets/img/simple116-720.webp 720w, assets/img/simple116-1040.webp 1040w, assets/img/simple116-1560.webp 1560w, assets/img/simple116-1950.webp 1950w"
+               sizes="(max-width: 1000px) 94vw, 720px" width="1950" height="1370" loading="lazy" decoding="async"
+               alt="Palm Life's SIMPLE screen: the five space buttons, seven knobs including Bloom, Wobble and Hiss, the room picture, the cassette and the Chorus, Phaser and Gate switches.">
+        </figure>
+      </div>
     </div>
   </section>
 
@@ -636,7 +663,7 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
         <div>
           <p class="ch-k">INSIDE</p>
           <h2 id="inside-title">What's inside.</h2>
-          <p class="intro">Four sections, A to D, plus chorus, phaser and two LFOs. VIEW (right) shows how long the reverb rings at every frequency: drag the dots to reshape it. New to the sound? Read <a href="guides/80s-reverb-sound/">how to get the 80s reverb sound</a>.</p>
+          <p class="intro">Four sections, A to D, plus chorus, phaser and two LFOs, or just the essentials on the SIMPLE screen. VIEW (right) shows how long the reverb rings at every frequency: drag the dots to reshape it. New to the sound? Read <a href="guides/80s-reverb-sound/">how to get the 80s reverb sound</a>.</p>
         </div>
         <img class="shot lift" src="assets/img/reverb-view-114-920.webp" srcset="assets/img/reverb-view-114-920.webp 920w, assets/img/reverb-view-114-1380.webp 1380w" sizes="(max-width: 1100px) 94vw, 680px" width="1380" height="900" loading="lazy" decoding="async" alt="The reverb VIEW: how long the reverb rings at every frequency, with draggable decay and damping dots.">
       </div>
@@ -675,7 +702,7 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
 
       <ul class="feats">
         <li><strong>Rewind</strong>Hold it: the tape brakes and spins backwards with a VHS squeal.</li>
-        <li><strong>Roll the dice</strong>Fresh, musical settings in one click. Padlocks keep what you love.</li>
+        <li><strong>Roll the dice</strong>A fresh space and settings in one click. Padlocks keep what you love.</li>
         <li><strong>Built-in help</strong>Point at anything to see what it does. Right-click a knob for more.</li>
         <li><strong>Ducking</strong>Big reverbs that step aside while the vocal sings.</li>
         <li><strong>A/B and undo</strong>Two settings side by side, plus full undo and redo.</li>
