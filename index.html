@@ -57,9 +57,8 @@
    "offers": [
     {
      "@type": "Offer",
-     "price": "14.99",
+     "price": "9.99",
      "priceCurrency": "GBP",
-     "priceValidUntil": "2026-12-07",
      "availability": "https://schema.org/InStock",
      "url": "https://buy.polar.sh/polar_cl_Z6hWW8wcBNTjCknXiNJwFevRMqq932W9D2WHH42jSv4",
      "seller": {
@@ -68,9 +67,8 @@
     },
     {
      "@type": "Offer",
-     "price": "19.99",
+     "price": "12.99",
      "priceCurrency": "USD",
-     "priceValidUntil": "2026-12-07",
      "availability": "https://schema.org/InStock",
      "url": "https://buy.polar.sh/polar_cl_Z6hWW8wcBNTjCknXiNJwFevRMqq932W9D2WHH42jSv4",
      "seller": {
@@ -454,7 +452,7 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
     <nav aria-label="Main">
       <a href="#watch">WATCH</a><a href="#listen">LISTEN</a><a href="#spaces">SPACES</a><a href="#inside">INSIDE</a><a href="#free">FREE</a><a href="#presets">PRESETS</a><a href="#nightfin">NIGHTFIN</a><a href="#faq">FAQ</a><a href="#support">SUPPORT</a>
     </nav>
-    <a class="buy" href="https://buy.polar.sh/polar_cl_Z6hWW8wcBNTjCknXiNJwFevRMqq932W9D2WHH42jSv4">Buy<span class="hide-sm"> <span class="price-now">£14.99 / $19.99</span></span></a>
+    <a class="buy" href="https://buy.polar.sh/polar_cl_Z6hWW8wcBNTjCknXiNJwFevRMqq932W9D2WHH42jSv4">Buy<span class="hide-sm"> <span class="price-now">£9.99 / $12.99</span></span></a>
   </div>
 </header>
 
@@ -468,7 +466,7 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
       <p class="lead">The sound of NightFin's records, in a plug-in: lush 80s halls, worn videotape and slow stereo drift.</p>
       <div class="ctas">
         <a class="btn solid trial-link" href="#try">Try free for 14 days</a>
-        <a class="btn ghost" href="https://buy.polar.sh/polar_cl_Z6hWW8wcBNTjCknXiNJwFevRMqq932W9D2WHH42jSv4">Buy · <span class="price-now">£14.99 / $19.99</span></a>
+        <a class="btn ghost" href="https://buy.polar.sh/polar_cl_Z6hWW8wcBNTjCknXiNJwFevRMqq932W9D2WHH42jSv4">Buy · <span class="price-now">£9.99 / $12.99</span></a>
       </div>
     </div>
 
@@ -901,10 +899,9 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
           <p class="small" style="margin-top:14px"><span class="dl-version">Version 1.15.1</span> · about 20 MB · no card, no account · includes Orbit and NightRoll, free for good</p>
         </div>
         <div class="panel paybox">
-          <p class="k launch-only">LAUNCH PRICE</p>
-          <p class="amount price-main">£14.99</p>
-          <p class="alt-price price-alt">$19.99 in the US</p>
-          <p class="was launch-only">Normally <span class="price-normal">£19.99 / $26.99</span>. <span class="days-left">Launch price until 7 December.</span></p>
+          <p class="k">PRICE</p>
+          <p class="amount price-main">£9.99</p>
+          <p class="alt-price price-alt">$12.99 in the US</p>
           <a class="btn solid" href="https://buy.polar.sh/polar_cl_Z6hWW8wcBNTjCknXiNJwFevRMqq932W9D2WHH42jSv4">Buy Palm Life</a>
           <p class="small" style="margin-top:14px">Secure checkout by Polar. VAT handled at checkout. Try it free first: there are no refunds. Already trying it? Your key unlocks the copy you have.</p>
           <ul class="specs">
@@ -961,7 +958,7 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
 </footer>
 <div class="stickybar">
   <a class="btn solid trial-link" href="#try">Try free</a>
-  <a class="btn ghost" href="https://buy.polar.sh/polar_cl_Z6hWW8wcBNTjCknXiNJwFevRMqq932W9D2WHH42jSv4">Buy <span class="price-now">£14.99 / $19.99</span></a>
+  <a class="btn ghost" href="https://buy.polar.sh/polar_cl_Z6hWW8wcBNTjCknXiNJwFevRMqq932W9D2WHH42jSv4">Buy <span class="price-now">£9.99 / $12.99</span></a>
 </div>
 
 <script>
@@ -1203,27 +1200,14 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
   });
 
   // Prices in pounds and dollars. US visitors see dollars first (that's what checkout charges them).
-  var end = new Date('2026-12-07T23:59:59Z'), days = Math.ceil((end - new Date()) / 86400000), launch = days > 0;
   var us = false;
   try { us = /^America\//.test(Intl.DateTimeFormat().resolvedOptions().timeZone) && /-US$/i.test(navigator.language || ''); } catch (e) {}
-  var gbp = launch ? '£14.99' : '£19.99', usd = launch ? '$19.99' : '$26.99';
+  var gbp = '£9.99', usd = '$12.99';
   var both = us ? usd + ' / ' + gbp : gbp + ' / ' + usd;
   document.querySelectorAll('.price-now').forEach(function (e) { e.textContent = both; });
   document.querySelectorAll('.price-main').forEach(function (e) { e.textContent = us ? usd : gbp; });
   document.querySelectorAll('.price-alt').forEach(function (e) { e.textContent = us ? gbp + ' in the UK' : usd + ' in the US'; });
-  document.querySelectorAll('.price-normal').forEach(function (e) { e.textContent = us ? '$26.99 / £19.99' : '£19.99 / $26.99'; });
-  if (! launch)   // launch is over: the normal price everywhere, and no launch wording
-    document.querySelectorAll('.launch-only, .launch-left, .days-left').forEach(function (e) { e.style.display = 'none'; });
-  document.querySelectorAll('.days-left').forEach(function (e) {
-    if (days > 1) e.innerHTML = '<b>' + days + ' days left</b> at this price.';
-    else if (days === 1) e.innerHTML = '<b>Last day</b> at this price.';
-  });
-  document.querySelectorAll('.launch-left').forEach(function (e) {
-    var later = us ? '$26.99 / £19.99' : '£19.99 / $26.99';
-    if (days > 1) e.innerHTML = 'Launch price ' + both + ' for <b>' + days + ' more days</b>, then ' + later + '.';
-    else if (days === 1) e.innerHTML = '<b>Last day</b> of the ' + both + ' launch price.';
-  });
-
+  document.querySelectorAll('.launch-only, .launch-left, .days-left').forEach(function (e) { e.style.display = 'none'; });
 
   // Phones: a buy bar once you've scrolled past the top
   var sb = document.querySelector('.stickybar');
