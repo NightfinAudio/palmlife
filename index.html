@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Palm Life: 80s Reverb Plugin with VHS Tape, Chorus &amp; Auto-Pan (VST3 / AU) | NightFin</title>
-<meta name="description" content="Palm Life: an 80s reverb VST3 plug-in with VHS tape ageing, chorus, phaser and auto-pan. Lush synthwave and vaporwave space for Windows and Mac. VST3, AU and standalone. By NightFin.">
+<title>Palm Life PL-86: 80s Reverb Plugin with Tape, Chorus &amp; Auto-Pan (VST3 / AU) | NightFin</title>
+<meta name="description" content="Palm Life PL-86: an 80s reverb VST3 plug-in with VHS tape ageing, chorus, phaser and auto-pan. Lush synthwave and vaporwave space for Windows and Mac. VST3, AU and standalone. By NightFin.">
 <meta name="theme-color" content="#0a1630">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://nightfinaudio.com/">
@@ -43,10 +43,10 @@
    "applicationCategory": "MultimediaApplication",
    "applicationSubCategory": "Audio plug-in (VST3, AU)",
    "operatingSystem": "Windows 10, Windows 11, macOS 11 or later",
-   "softwareVersion": "1.16.0",
-   "description": "Palm Life is an 80s reverb plug-in by NightFin: lush hi-fi reverb, VHS tape ageing with tape, VHS or TV hiss, chorus, phaser, auto-pan, two LFOs you can draw yourself, a live spectrum and a Rewind button, with 64 presets. VST3 and AU for Windows and Mac.",
-   "image": "https://nightfinaudio.com/assets/img/og.jpg?v=114",
-   "screenshot": "https://nightfinaudio.com/assets/img/pl115-sunset-1560.webp",
+   "softwareVersion": "2.0.0",
+   "description": "Palm Life is an 80s reverb plug-in by NightFin: lush hi-fi reverb, VHS tape ageing with tape, VHS or TV hiss, chorus, phaser, auto-pan, two LFOs you can draw yourself, a live spectrum and a Rewind button, with six reverb spaces, seven looks and 59 presets. VST3 and AU for Windows and Mac.",
+   "image": "https://nightfinaudio.com/assets/img/og20.jpg?v=200",
+   "screenshot": "https://nightfinaudio.com/assets/img/pl20-console-1560.webp",
    "url": "https://nightfinaudio.com/",
    "author": {
     "@id": "https://nightfinaudio.com/#nightfin"
@@ -127,17 +127,17 @@
 </script>
 
 <meta property="og:type" content="product">
-<meta property="og:title" content="Palm Life: 80s reverb plugin with VHS tape, by NightFin">
+<meta property="og:title" content="Palm Life PL-86: 80s reverb plugin with VHS tape, by NightFin">
 <meta property="og:description" content="Lush 80s halls, worn videotape, chorus, phaser and auto-pan in one plugin. VST3 and AU for Windows and Mac.">
 <meta property="og:site_name" content="NightFin Audio">
-<meta property="og:image:alt" content="The Palm Life reverb plugin in its Sunset theme">
-<meta property="og:image" content="https://nightfinaudio.com/assets/img/og.jpg?v=114">
+<meta property="og:image:alt" content="The Palm Life PL-86 reverb plugin in its Console theme">
+<meta property="og:image" content="https://nightfinaudio.com/assets/img/og20.jpg?v=200">
 <meta property="og:url" content="https://nightfinaudio.com/">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="preload" href="assets/fonts/space-grotesk-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/vt323-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="assets/img/pl115-sunset-1560.webp" imagesrcset="assets/img/pl115-sunset-720.webp 720w, assets/img/pl115-sunset-1040.webp 1040w, assets/img/pl115-sunset-1560.webp 1560w, assets/img/pl115-sunset-1950.webp 1950w" imagesizes="(max-width: 1100px) 94vw, 1040px">
+<link rel="preload" as="image" href="assets/img/pl20-console-1560.webp" imagesrcset="assets/img/pl20-console-720.webp 720w, assets/img/pl20-console-1040.webp 1040w, assets/img/pl20-console-1560.webp 1560w, assets/img/pl20-console-1950.webp 1950w" imagesizes="(max-width: 1100px) 94vw, 1040px">
 <style>
 @font-face { font-family: "Michroma"; src: url(assets/fonts/Michroma-Regular.woff2) format("woff2"); font-display: swap; }
 @font-face { font-family: "Share Tech Mono"; src: url(assets/fonts/ShareTechMono-Regular.woff2) format("woff2"); font-display: swap; }
@@ -390,6 +390,8 @@ img, video { max-width: 100%; }
 .s116-shot { margin: 0; } .s116-shot img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid #23262e; box-shadow: 0 30px 80px rgba(0,0,0,.5); }
 @media (max-width: 1000px) { .simple116 { grid-template-columns: 1fr; } .s116-shot { order: -1; } }
 
+.new20-h { margin: 56px 0 0; font: 600 clamp(22px, 2.2vw, 28px)/1.2 var(--display); color: #fff; }
+.new20-h + .feats { margin-top: 20px; }
 /* presets */
 .presets-box { margin-top: 36px; border: 1px solid var(--line); border-radius: 18px; background: var(--card); }
 .presets-box summary { cursor: pointer; list-style: none; padding: 22px 26px; display: flex; justify-content: space-between; align-items: center; font: 600 18px var(--display); color: #fff; }
@@ -478,7 +480,7 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
     <div class="stars" aria-hidden="true"></div>
 
     <div class="copy">
-      <a class="newpill" href="#simple"><b>NEW 1.16</b>A simpler front screen with all five spaces <span aria-hidden="true">→</span></a>
+      <a class="newpill" href="#spaces"><b>NEW 2.0</b>Palm Life PL-86: Reverse reverb, seven looks, a cleaner engine <span aria-hidden="true">→</span></a>
       <h1 id="hero-title">Reverb that sounds<br class="br-lg"> like a memory.</h1>
       <p class="lead">The sound of NightFin's records, in a plug-in: lush 80s halls, worn videotape and slow stereo drift.</p>
       <div class="ctas">
@@ -499,10 +501,10 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
         <svg class="palm p3" viewBox="0 0 120 120" aria-hidden="true"><path d="M74 120 Q68 76 60 40 L63 40 Q72 76 79 120 Z"/><path d="M61 40 q-28-8-50 6 q24-12 50-4Z M61 40 q-22 6-34 28 q14-22 34-26Z M61 40 q8-20 32-22 q-26 8-30 24Z M61 40 q28-6 46 12 q-22-14-44-10Z M61 40 q18 10 22 32 q-8-20-24-30Z M61 40 q-8-18-28-24 q20 4 30 22Z"/></svg>
       </div>
       <figure class="tv">
-        <img id="hero-img" src="assets/img/pl115-sunset-1040.webp"
-             srcset="assets/img/pl115-sunset-720.webp 720w, assets/img/pl115-sunset-1040.webp 1040w, assets/img/pl115-sunset-1560.webp 1560w, assets/img/pl115-sunset-1950.webp 1950w"
+        <img id="hero-img" src="assets/img/pl20-console-1040.webp"
+             srcset="assets/img/pl20-console-720.webp 720w, assets/img/pl20-console-1040.webp 1040w, assets/img/pl20-console-1560.webp 1560w, assets/img/pl20-console-1950.webp 1950w"
              sizes="(max-width: 1180px) 94vw, 1124px" width="1950" height="1370" fetchpriority="high" decoding="async"
-             alt="The Palm Life plug-in in its Sunset theme: knobs on a navy-to-orange sky, a glowing display, a cassette window, a reverb tail monitor and a big Nostalgia knob.">
+             alt="The Palm Life PL-86 plug-in in its Console theme: dark panels, glowing knobs, an amber display, a cassette drawn in line, a reverb tail monitor and a big Nostalgia knob.">
       </figure>
       <p class="toast" role="status" hidden><b>AFTER HOURS</b><span>You found it. There's more on the faceplate than you can see.</span></p>
     </div>
@@ -522,10 +524,13 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
       </div>
       <div class="looks" role="group" aria-label="Plug-in looks">
         <span class="lbl" aria-hidden="true">LOOKS</span>
-        <button type="button" data-t="studio" aria-pressed="false"><i style="background:#d9cdb4"></i>Studio</button>
-        <button type="button" data-t="midnight" aria-pressed="false"><i style="background:#2b2d33;box-shadow:inset 0 0 0 1px #555"></i>Midnight</button>
-        <button type="button" data-t="sunset" aria-pressed="true"><i style="background:linear-gradient(180deg,#1b2a55,#f3a76c)"></i>Sunset</button>
-        <button type="button" data-t="dusk" aria-pressed="false"><i style="background:linear-gradient(180deg,#2a2660,#e59ad8)"></i>Dusk</button>
+        <button type="button" data-t="console" aria-pressed="true"><i style="background:#23222b;box-shadow:inset 0 0 0 1px #555"></i>Console</button>
+        <button type="button" data-t="poly" aria-pressed="false"><i style="background:linear-gradient(135deg,#2a2d3a,#e8506a)"></i>Poly</button>
+        <button type="button" data-t="walnut" aria-pressed="false"><i style="background:linear-gradient(135deg,#6b4226,#c9a36a)"></i>Walnut</button>
+        <button type="button" data-t="hifi" aria-pressed="false"><i style="background:#c9c9c6"></i>Hi-Fi</button>
+        <button type="button" data-t="fm" aria-pressed="false"><i style="background:linear-gradient(135deg,#1c2a2a,#39d0c0)"></i>FM</button>
+        <button type="button" data-t="beige" aria-pressed="false"><i style="background:#d8ccb2"></i>Beige</button>
+        <button type="button" data-t="neon" aria-pressed="false"><i style="background:linear-gradient(135deg,#17163a,#ff4fd8)"></i>Neon</button>
       </div>
       <p class="small deck-note">Flip between DRY and PALM LIFE while it plays. Windows and Mac · VST3, AU and standalone.</p>
     </div>
@@ -561,7 +566,7 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
         <p class="seg" id="vfd-name" aria-live="polite">MIAMI NIGHTS</p>
         <p class="note" id="vfd-note">Big, wide hall with a little tape warmth.</p>
         <div class="meter" id="meter" aria-hidden="true"></div>
-        <audio id="player" controls preload="none" src="assets/audio/demos/song-miami.mp3"></audio>
+        <audio id="player" controls preload="none" src="assets/audio/demos20/song-miami.mp3"></audio>
         <div class="demo-tabs" role="tablist" aria-label="Choose what to hear it on">
           <span class="demo-tabs-label" aria-hidden="true">HEAR IT ON</span>
           <button class="demo-tab" type="button" role="tab" id="tab-song" aria-controls="demos-song" aria-selected="true" data-group="song">SONG</button>
@@ -573,39 +578,46 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
         <div class="demos" role="tabpanel" id="demos-song" aria-labelledby="tab-song" data-group="song">
           <button class="demo" type="button" aria-pressed="false" data-src="song-dry" data-name="SONG DRY" data-note="The song with no plug-in.">DRY</button>
           <button class="demo" type="button" aria-pressed="true" data-src="song-miami" data-name="MIAMI NIGHTS" data-note="Big, wide hall with a little tape warmth.">MIAMI NIGHTS</button>
+          <button class="demo" type="button" aria-pressed="false" data-src="song-dreams" data-name="DREAMS" data-note="New in 2.0: NightFin&#39;s own. Lush and dreamy, with a slow tape sway.">DREAMS</button>
           <button class="demo" type="button" aria-pressed="false" data-src="song-neonhall" data-name="NEON HALL" data-note="A twelve-second wash with deep shimmer.">NEON HALL</button>
+          <button class="demo" type="button" aria-pressed="false" data-src="song-midnight" data-name="MIDNIGHT CONSOLE" data-note="New in 2.0: a hall through the reel-to-reel.">MIDNIGHT CONSOLE</button>
           <button class="demo" type="button" aria-pressed="false" data-src="song-rewind" data-name="REWIND 1986" data-note="Heavy VHS: wow, flutter, hiss and a narrow, worn tone.">REWIND 1986</button>
           <button class="demo" type="button" aria-pressed="false" data-src="song-emptymall" data-name="EMPTY MALL 1989" data-note="Vaporwave. A mall after closing.">EMPTY MALL 1989</button>
-          <button class="demo" type="button" aria-pressed="false" data-src="song-pumping" data-name="PUMPING NEON" data-note="New in 1.9: an LFO pumps the reverb on every beat.">PUMPING NEON</button>
+          <button class="demo" type="button" aria-pressed="false" data-src="song-pumping" data-name="PUMPING NEON" data-note="An LFO pumps the reverb on every beat.">PUMPING NEON</button>
           <button class="demo" type="button" aria-pressed="false" data-src="song-outsideclub" data-name="OUTSIDE CLUB" data-note="The party&#39;s on the other side of the wall.">OUTSIDE THE CLUB</button>
-          <button class="demo" type="button" aria-pressed="false" data-src="song-bleachers" data-name="BLEACHERS" data-note="Prom night, under the bleachers. The music&#39;s out there.">UNDER THE BLEACHERS</button>
+          <button class="demo" type="button" aria-pressed="false" data-src="song-cassette" data-name="CASSETTE DECK" data-note="New in 2.0, Tape Only: no reverb, just the song on a cassette.">CASSETTE DECK</button>
         </div>
         <div class="demos" role="tabpanel" id="demos-keys" aria-labelledby="tab-keys" data-group="keys" hidden>
           <button class="demo" type="button" aria-pressed="false" data-src="keys-dry" data-name="KEYS DRY" data-note="FM electric piano chords, no plug-in.">DRY</button>
-          <button class="demo" type="button" aria-pressed="false" data-src="keys-glass" data-name="GLASS KEYS" data-note="Sparkle for FM pianos and bells.">GLASS KEYS</button>
-          <button class="demo" type="button" aria-pressed="false" data-src="keys-pastel" data-name="PASTEL PLATE" data-note="A bright, short plate. Great on keys.">PASTEL PLATE</button>
+          <button class="demo" type="button" aria-pressed="false" data-src="keys-epplate" data-name="EP PLATE" data-note="Glassy keys with a splash on every note.">ELECTRIC PIANO PLATE</button>
           <button class="demo" type="button" aria-pressed="false" data-src="keys-stringsky" data-name="STRING MACHINE" data-note="Ensemble chorus shimmering on a big hall.">STRING MACHINE SKY</button>
           <button class="demo" type="button" aria-pressed="false" data-src="keys-phase87" data-name="PHASE SHIFT 87" data-note="A slow phaser sweep with a little tape wear.">PHASE SHIFT 1987</button>
-          <button class="demo" type="button" aria-pressed="false" data-src="keys-breathing" data-name="BREATHING HALL" data-note="New in 1.9: LFOs make the room slowly grow and shrink.">BREATHING HALL</button>
+          <button class="demo" type="button" aria-pressed="false" data-src="keys-breathing" data-name="BREATHING HALL" data-note="LFOs make the room slowly grow and shrink.">BREATHING HALL</button>
+          <button class="demo" type="button" aria-pressed="false" data-src="keys-tempochorus" data-name="TEMPO CHORUS" data-note="New in 2.0: the chorus locked to the tempo.">TEMPO CHORUS KEYS</button>
+          <button class="demo" type="button" aria-pressed="false" data-src="keys-firstdigital" data-name="FIRST DIGITAL" data-note="New in 2.0, ERA 1979: dark and grainy, like the first digital boxes.">FIRST DIGITAL HALL</button>
         </div>
         <div class="demos" role="tabpanel" id="demos-piano" aria-labelledby="tab-piano" data-group="piano" hidden>
           <button class="demo" type="button" aria-pressed="false" data-src="piano-dry" data-name="PIANO DRY" data-note="A soft piano, no plug-in.">DRY</button>
-          <button class="demo" type="button" aria-pressed="false" data-src="piano-lounge" data-name="PIANO LOUNGE" data-note="New in 1.10: warm chorus on a soft room. Made for keys.">PIANO LOUNGE</button>
+          <button class="demo" type="button" aria-pressed="false" data-src="piano-lounge" data-name="PIANO LOUNGE" data-note="Warm chorus on a soft room. Made for keys.">PIANO LOUNGE</button>
+          <button class="demo" type="button" aria-pressed="false" data-src="piano-woodroom" data-name="WOOD LIVE ROOM" data-note="Soft wooden walls. Natural on anything.">WOOD LIVE ROOM</button>
         </div>
         <div class="demos" role="tabpanel" id="demos-lead" aria-labelledby="tab-lead" data-group="lead" hidden>
           <button class="demo" type="button" aria-pressed="false" data-src="lead-dry" data-name="LEAD DRY" data-note="A synth lead melody, no plug-in.">DRY</button>
-          <button class="demo" type="button" aria-pressed="false" data-src="lead-chase" data-name="LEAD CHASE" data-note="A big lead that still cuts through.">LEAD CHASE</button>
           <button class="demo" type="button" aria-pressed="false" data-src="lead-nightdrive" data-name="NIGHT DRIVE PAN" data-note="The tail drifts left and right around the dry lead.">NIGHT DRIVE PAN</button>
-          <button class="demo" type="button" aria-pressed="false" data-src="lead-headlights" data-name="HEADLIGHTS" data-note="The tail sweeps across like passing cars.">HEADLIGHTS SWEEP</button>
-          <button class="demo" type="button" aria-pressed="false" data-src="lead-swell" data-name="SWELL EVERY BAR" data-note="New in 1.9: the reverb blooms into each bar.">SWELL EVERY BAR</button>
-          <button class="demo" type="button" aria-pressed="false" data-src="lead-warped" data-name="WARPED CASSETTE" data-note="New in 1.9: a worn tape that never plays the same.">WARPED CASSETTE</button>
+          <button class="demo" type="button" aria-pressed="false" data-src="lead-swell" data-name="SWELL EVERY BAR" data-note="The reverb blooms into each bar.">SWELL EVERY BAR</button>
+          <button class="demo" type="button" aria-pressed="false" data-src="lead-swimming" data-name="SWIMMING PAD" data-note="New in 2.0, MOTION on Chorus: the tail itself swims.">SWIMMING PAD</button>
+          <button class="demo" type="button" aria-pressed="false" data-src="lead-drifting" data-name="DRIFTING CHAMBER" data-note="New in 2.0, MOTION on Drift: a chamber that never sits still.">DRIFTING CHAMBER</button>
+          <button class="demo" type="button" aria-pressed="false" data-src="lead-breathingwash" data-name="BREATHING WASH" data-note="New in 2.0, REVERSE: swells that keep rolling in.">BREATHING WASH</button>
+          <button class="demo" type="button" aria-pressed="false" data-src="lead-vhsrental" data-name="VHS RENTAL" data-note="New in 2.0, the VHS deck: wobbly, boxy, worn out.">VHS RENTAL</button>
         </div>
         <div class="demos" role="tabpanel" id="demos-drums" aria-labelledby="tab-drums" data-group="drums" hidden>
           <button class="demo" type="button" aria-pressed="false" data-src="drums-dry" data-name="DRUMS DRY" data-note="An 80s drum machine loop, no plug-in.">DRY</button>
           <button class="demo" type="button" aria-pressed="false" data-src="drums-gated" data-name="GATED SNARE" data-note="Big Gated Snare on the snare: a huge room that slams shut after each hit.">BIG GATED SNARE</button>
+          <button class="demo" type="button" aria-pressed="false" data-src="drums-reverse" data-name="REVERSE SNARE" data-note="New in 2.0, REVERSE on the snare: every hit sucks back in.">REVERSE SNARE</button>
+          <button class="demo" type="button" aria-pressed="false" data-src="drums-1983" data-name="1983 SNARE BOX" data-note="New in 2.0, ERA 1983 on the snare: the crunchy reverb of early drum records.">1983 SNARE BOX</button>
           <button class="demo" type="button" aria-pressed="false" data-src="drums-room85" data-name="DRUM ROOM 1985" data-note="A tight room for the whole kit.">DRUM ROOM 1985</button>
           <button class="demo" type="button" aria-pressed="false" data-src="drums-bathroom" data-name="TILED BATHROOM" data-note="Small, bright and tiled.">TILED BATHROOM</button>
-          <button class="demo" type="button" aria-pressed="false" data-src="drums-stutter" data-name="STUTTER HALL" data-note="New in 1.9: trance-gate chops on a big tail.">STUTTER HALL</button>
+          <button class="demo" type="button" aria-pressed="false" data-src="drums-liveroom" data-name="LIVE ROOM KIT" data-note="Hard walls. Puts the kit in a real room.">LIVE ROOM KIT</button>
         </div>
       </div>
     </div>
@@ -613,13 +625,13 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
 
   <section class="ch" id="spaces" aria-labelledby="spaces-title">
     <div class="wrap">
-      <p class="ch-k">NEW IN 1.15</p>
-      <h2 id="spaces-title">Five spaces. Tune each one.</h2>
+      <p class="ch-k">NEW IN 2.0</p>
+      <h2 id="spaces-title">Six spaces. Tune each one.</h2>
       <ul class="newstrip" aria-label="New in this version">
-        <li><b>5</b><span>reverb spaces, each with its own TUNE knobs</span></li>
-        <li><b>You</b><span>drag yourself around the room to change where you listen</span></li>
-        <li><b>64</b><span>presets, 16 of them new for the new spaces</span></li>
-        <li><b>2&times;</b><span>more WOW at the top of the knob, for properly warped tape</span></li>
+        <li><b>6</b><span>reverb spaces, now with Reverse: the backwards 80s swell</span></li>
+        <li><b>2.0</b><span>a new engine: cleaner tape, chorus and warmth. Old projects sound exactly as they did</span></li>
+        <li><b>7</b><span>looks, each built differently, not just recoloured</span></li>
+        <li><b>59</b><span>presets, 19 of them new</span></li>
       </ul>
       <div class="spaces">
         <div class="sp-list" role="tablist" aria-label="Reverb spaces">
@@ -628,9 +640,10 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
           <button role="tab" aria-selected="false" data-sp="plate"><b>Plate</b><span>The classic 80s vocal and snare plate, with SPLASH for that bright metallic zing.</span></button>
           <button role="tab" aria-selected="false" data-sp="room"><b>Room</b><span>A real room, from soft wood to hard tiles. Move closer to a wall.</span></button>
           <button role="tab" aria-selected="false" data-sp="chamber"><b>Chamber</b><span>A warm studio echo chamber, between a room and a hall.</span></button>
+          <button role="tab" aria-selected="false" data-sp="reverse"><b>Reverse</b><span>New in 2.0. The sound swells up backwards, then stops: reverse snares and vocal swells.</span></button>
         </div>
         <figure class="sp-shot">
-          <img id="sp-img" src="assets/img/tune-hall-870.webp" srcset="assets/img/tune-hall-870.webp 870w, assets/img/tune-hall-1740.webp 1740w"
+          <img id="sp-img" src="assets/img/tune20-hall-870.webp" srcset="assets/img/tune20-hall-870.webp 870w, assets/img/tune20-hall-1740.webp 1740w"
                sizes="(max-width: 1000px) 94vw, 700px" width="1740" height="860" loading="lazy" decoding="async"
                alt="The TUNE panel for the Hall: a picture of the hall you can drag yourself around, and its SIZE, REFLECTIONS, BLOOM and LOW END knobs.">
           <figcaption>Pick a space in section A, then click TUNE. The picture follows every knob.</figcaption>
@@ -638,22 +651,34 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
       </div>
       <div class="simple116" id="simple">
         <div class="s116-text">
-          <h3>New in 1.16: everything on one screen.</h3>
+          <h3>SIMPLE: everything on one screen.</h3>
           <p>Click SIMPLE and the essentials are right in front of you. Pick a space, then shape it with seven knobs, including one that changes with the space: TONE on Classic, BLOOM on Hall and Chamber, SPLASH on Plate, WALLS on Room.</p>
           <ul>
             <li><b>Your space:</b> the room picture, where you can drag yourself around.</li>
             <li><b>Tape:</b> WOBBLE and HISS right on the front.</li>
             <li><b>Extras:</b> chorus, phaser and a GATE switch for the big 80s drum sound.</li>
-            <li><b>Dice:</b> the dice on the top bar now picks a space too.</li>
+            <li><b>Dice:</b> the dice on the top bar picks a space too.</li>
           </ul>
           <p class="s116-small">Want every control? Click FULL at any time.</p>
         </div>
         <figure class="s116-shot">
-          <img src="assets/img/simple116-1040.webp" srcset="assets/img/simple116-720.webp 720w, assets/img/simple116-1040.webp 1040w, assets/img/simple116-1560.webp 1560w, assets/img/simple116-1950.webp 1950w"
+          <img src="assets/img/simple20-1040.webp" srcset="assets/img/simple20-720.webp 720w, assets/img/simple20-1040.webp 1040w, assets/img/simple20-1560.webp 1560w, assets/img/simple20-1950.webp 1950w"
                sizes="(max-width: 1000px) 94vw, 720px" width="1950" height="1370" loading="lazy" decoding="async"
-               alt="Palm Life's SIMPLE screen: the five space buttons, seven knobs including Bloom, Wobble and Hiss, the room picture, the cassette and the Chorus, Phaser and Gate switches.">
+               alt="Palm Life's SIMPLE screen: the six space buttons, seven knobs including Bloom, Wobble and Hiss, the room picture, the cassette and the Chorus, Phaser and Gate switches.">
         </figure>
       </div>
+      <h3 class="new20-h">Also new in 2.0</h3>
+      <ul class="feats">
+        <li><strong>Era</strong>Run the reverb through the converters of 1987, 1983 or 1979: darker and grainier each step back.</li>
+        <li><strong>Machine</strong>Pick the tape deck: Cassette, VHS or Reel. Each wobbles, saturates and hisses its own way.</li>
+        <li><strong>Motion</strong>Choose how the tail moves: Lush, Drift or Chorus.</li>
+        <li><strong>Tape Only</strong>Switch the reverb off and use the PL-86 as a tape deck, with five presets to start from.</li>
+        <li><strong>A/B slider</strong>Blend from one sound to another. Each side remembers its preset.</li>
+        <li><strong>Preview</strong>Hear every preset on a built-in loop, before you set up a track.</li>
+        <li><strong>Your starting sound</strong>Choose the preset every new Palm Life opens on. Rename, import and export your own.</li>
+        <li><strong>Stop Tail</strong>Silence a long or frozen reverb at once, without a click.</li>
+        <li><strong>Output safety</strong>Catches peaks just before they clip. Everything below is left alone.</li>
+      </ul>
     </div>
   </section>
 
@@ -663,20 +688,20 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
         <div>
           <p class="ch-k">INSIDE</p>
           <h2 id="inside-title">What's inside.</h2>
-          <p class="intro">Four sections, A to D, plus chorus, phaser and two LFOs, or just the essentials on the SIMPLE screen. VIEW (right) shows how long the reverb rings at every frequency: drag the dots to reshape it. New to the sound? Read <a href="guides/80s-reverb-sound/">how to get the 80s reverb sound</a>.</p>
+          <p class="intro">Four sections, A to D, plus chorus, phaser and two LFOs, or just the essentials on the SIMPLE screen. VIEW (right) shows how long the reverb rings at every frequency: drag the dots to reshape it. New to the sound? Read <a href="guides/80s-reverb-sound/">how to get the 80s reverb sound</a>, or <a href="manual/">the manual</a> for every control.</p>
         </div>
-        <img class="shot lift" src="assets/img/reverb-view-114-920.webp" srcset="assets/img/reverb-view-114-920.webp 920w, assets/img/reverb-view-114-1380.webp 1380w" sizes="(max-width: 1100px) 94vw, 680px" width="1380" height="900" loading="lazy" decoding="async" alt="The reverb VIEW: how long the reverb rings at every frequency, with draggable decay and damping dots.">
+        <img class="shot lift" src="assets/img/reverb-view-20-920.webp" srcset="assets/img/reverb-view-20-920.webp 920w, assets/img/reverb-view-20-1380.webp 1380w" sizes="(max-width: 1100px) 94vw, 680px" width="1380" height="900" loading="lazy" decoding="async" alt="The reverb VIEW: how long the reverb rings at every frequency, with draggable decay and damping dots.">
       </div>
       <div class="grid">
         <article class="mod">
           <div class="mod-h"><b style="background:var(--flamingo)" aria-hidden="true">A</b><h3>PALM / REVERB</h3></div>
-          <p>The wide, shimmering reverb of late-80s records, in five spaces, from a tight room to a twenty-second wash. Plus the gated 80s drum sound.</p>
-          <p class="controls"><span>Type</span> · <span>Tune</span> · <span>Size</span> · <span>Decay</span> · <span>Damping</span> · <span>Shimmer</span> · <span>Pre-delay</span> · <span>Width</span> · <span>Amount</span> · <span>Duck</span> · <span>Gate: threshold, hold, release</span></p>
+          <p>The wide, shimmering reverb of late-80s records, in six spaces, from a tight room to a twenty-second wash to a backwards swell. Plus the gated 80s drum sound.</p>
+          <p class="controls"><span>Type</span> · <span>Era</span> · <span>Tune</span> · <span>Size</span> · <span>Decay</span> · <span>Damping</span> · <span>Shimmer</span> · <span>Pre-delay</span> · <span>Width</span> · <span>Amount</span> · <span>Duck</span> · <span>Gate: threshold, hold, release</span></p>
         </article>
         <article class="mod">
           <div class="mod-h"><b style="background:var(--seafoam)" aria-hidden="true">B</b><h3>AGE / VHS</h3></div>
           <p>Puts your sound on an old tape: wobble, flutter, saturation, dropouts, and tape, VHS or TV hiss. On everything or only the reverb.</p>
-          <p class="controls"><span>Wow</span> · <span>Flutter</span> · <span>Warmth</span> · <span>Hiss</span> · <span>Fade</span> · <span>Output</span> · <span>Hiss: Tape / VHS / TV</span></p>
+          <p class="controls"><span>Wow</span> · <span>Flutter</span> · <span>Warmth</span> · <span>Hiss</span> · <span>Fade</span> · <span>Output</span> · <span>Machine: Cassette / VHS / Reel</span> · <span>Hiss: Tape / VHS / TV</span> · <span>Tape Only</span></p>
         </article>
         <article class="mod">
           <div class="mod-h"><b style="background:var(--sand)" aria-hidden="true">C</b><h3>DRIFT / AUTO PAN</h3></div>
@@ -705,10 +730,10 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
         <li><strong>Roll the dice</strong>A fresh space and settings in one click. Padlocks keep what you love.</li>
         <li><strong>Built-in help</strong>Point at anything to see what it does. Right-click a knob for more.</li>
         <li><strong>Ducking</strong>Big reverbs that step aside while the vocal sings.</li>
-        <li><strong>A/B and undo</strong>Two settings side by side, plus full undo and redo.</li>
+        <li><strong>A/B and undo</strong>Two settings side by side, a slider to blend between them, plus full undo and redo.</li>
         <li><strong>Sections on and off</strong>Only want the auto-pan? Switch the rest off.</li>
         <li><strong>A faceplate that moves</strong>Spinning reels, a live tail monitor, knobs that glow.</li>
-        <li><strong>Four looks, any size</strong>Studio, Midnight, Sunset or Dusk, from 100% to 200%.</li>
+        <li><strong>Seven looks, any size</strong>Console, Poly, Walnut, Hi-Fi, FM, Beige or Neon, from 75% to 200%.</li>
         <li><strong>One-click updates</strong>Click UPDATE NOW and Palm Life installs the new version.</li>
       </ul>
       </div>
@@ -783,119 +808,123 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
   <section class="ch" id="presets" aria-labelledby="presets-title">
     <div class="wrap">
       <p class="ch-k">PRESETS</p>
-      <h2 id="presets-title">64 sounds, sorted by what you're making.</h2>
-      <p class="intro">Every preset plays at about the same volume as your dry sound, so you can compare them fairly. New in 1.15.1: 16 presets for the new Hall, Plate, Room and Chamber, marked NEW.</p>
+      <h2 id="presets-title">59 sounds, sorted by what you're making.</h2>
+      <p class="intro">Every preset plays at about the same volume as your dry sound, so you can compare them fairly. New in 2.0: 19 presets marked NEW, with Reverse sounds and a Tape Only folder. Click PREVIEW in the plug-in to hear any of them on a built-in loop.</p>
       <details class="presets-box">
-        <summary>All 64 factory presets <span>LIST</span></summary>
+        <summary>All 59 factory presets <span>LIST</span></summary>
         <div class="presets">
     <div class="pcat">
-      <h3><i style="background:var(--vfd)" aria-hidden="true"></i>START HERE <span>4</span></h3>
+      <h3><i style="background:var(--vfd)" aria-hidden="true"></i>START HERE <span>6</span></h3>
       <ul>
         <li><b>Init</b>A blank tape. Start here.</li>
         <li><b>Miami Nights</b>The Palm Life sound. Try it first.</li>
         <li><b>Sunset Drive</b>A warm all-rounder for anything.</li>
-        <li><b>Steel Plate 86 <em class="pnew">NEW</em></b>The new Plate: bright zing, smooth tail.</li>
+        <li><b>Dreams <em class="pnew">NEW</em></b>NightFin's own: lush and dreamy, with a slow tape sway.</li>
+        <li><b>Steel Plate 86</b>The new Plate: bright zing, smooth tail.</li>
+        <li><b>Midnight Console <em class="pnew">NEW</em></b>New in 2.0: a hall through the reel-to-reel.</li>
       </ul>
     </div>
     <div class="pcat">
       <h3><i style="background:var(--flamingo)" aria-hidden="true"></i>VOCALS <span>6</span></h3>
       <ul>
         <li><b>Lead Vocal Halo</b>Pre-delay keeps the words upfront.</li>
-        <li><b>Backing Vox Haze</b>Pushes harmonies back in the room.</li>
         <li><b>Slow Jam Ballad</b>R&amp;B ballad. Ride the Duck knob.</li>
-        <li><b>Whisper Booth</b>Small and close. Spoken word.</li>
-        <li><b>Plate Vocal Sheen <em class="pnew">NEW</em></b>A classic vocal plate. Words stay clear.</li>
-        <li><b>Back Of The Hall <em class="pnew">NEW</em></b>Singer on stage, you at the back.</li>
+        <li><b>Plate Vocal Sheen</b>A classic vocal plate. Words stay clear.</li>
+        <li><b>Back Of The Hall</b>Singer on stage, you at the back.</li>
+        <li><b>1987 Vocal Shine <em class="pnew">NEW</em></b>ERA 1987 on a plate: that glossy pop vocal.</li>
+        <li><b>Reverse Vocal Swell <em class="pnew">NEW</em></b>REVERSE: a breath that rises after each line.</li>
       </ul>
     </div>
     <div class="pcat">
-      <h3><i style="background:var(--lilac)" aria-hidden="true"></i>KEYS &amp; SYNTHS <span>9</span></h3>
+      <h3><i style="background:var(--lilac)" aria-hidden="true"></i>KEYS &amp; SYNTHS <span>8</span></h3>
       <ul>
         <li><b>Neon Hall</b>A twelve second wash. Pads love it.</li>
-        <li><b>Pastel Plate</b>Bright and short. Great on keys.</li>
-        <li><b>Glass Keys</b>Sparkle for FM pianos and bells.</li>
         <li><b>Pad Bloom</b>Turns one chord into a whole sky.</li>
         <li><b>Arp Over Ocean</b>Ducked, so fast arps stay tight.</li>
-        <li><b>Lead Chase</b>Big lead that still cuts through.</li>
-        <li><b>Cathedral Pad <em class="pnew">NEW</em></b>A huge hall that swells in slowly.</li>
-        <li><b>Electric Piano Plate <em class="pnew">NEW</em></b>Glassy keys with a splash on every note.</li>
-        <li><b>Left Of The Stage <em class="pnew">NEW</em></b>Lead synth from near the left wall.</li>
+        <li><b>Cathedral Pad</b>A huge hall that swells in slowly.</li>
+        <li><b>Electric Piano Plate</b>Glassy keys with a splash on every note.</li>
+        <li><b>First Digital Hall <em class="pnew">NEW</em></b>ERA 1979: dark and grainy, like the first digital boxes.</li>
+        <li><b>Swimming Pad <em class="pnew">NEW</em></b>MOTION on Chorus: the tail itself swims.</li>
+        <li><b>Breathing Wash <em class="pnew">NEW</em></b>REVERSE with REPEATS up: swells that keep rolling in.</li>
       </ul>
     </div>
     <div class="pcat">
-      <h3><i style="background:var(--sand)" aria-hidden="true"></i>DRUMS <span>7</span></h3>
+      <h3><i style="background:var(--sand)" aria-hidden="true"></i>DRUMS <span>6</span></h3>
       <ul>
         <li><b>Big Gated Snare</b>The 80s snare. Use it on a send.</li>
-        <li><b>Tom Fill Thunder</b>Huge toms that stop on a dime.</li>
-        <li><b>Clap Sparkle</b>Short gated shine for claps.</li>
         <li><b>Drum Room 1985</b>A tight room for the whole kit.</li>
-        <li><b>Chamber Snare <em class="pnew">NEW</em></b>A tight, warm chamber. Snares and claps.</li>
-        <li><b>Gated Plate Snare <em class="pnew">NEW</em></b>The gated snare, on a splashy plate.</li>
-        <li><b>Live Room Kit <em class="pnew">NEW</em></b>Hard walls. Puts a kit in a real room.</li>
+        <li><b>Chamber Snare</b>A tight, warm chamber. Snares and claps.</li>
+        <li><b>Live Room Kit</b>Hard walls. Puts a kit in a real room.</li>
+        <li><b>1983 Snare Box <em class="pnew">NEW</em></b>ERA 1983: the crunchy snare reverb of early drum records.</li>
+        <li><b>Reverse Snare <em class="pnew">NEW</em></b>REVERSE: every hit sucks back in. Classic 80s.</li>
       </ul>
     </div>
     <div class="pcat">
-      <h3><i style="background:var(--seafoam)" aria-hidden="true"></i>GUITAR, BASS &amp; SAX <span>5</span></h3>
+      <h3><i style="background:var(--seafoam)" aria-hidden="true"></i>GUITAR, BASS &amp; SAX <span>3</span></h3>
       <ul>
         <li><b>Clean Chorus Gtr</b>Shimmering clean guitar, Vice era.</li>
-        <li><b>Fretless Fog</b>Dark and low. Keeps bass tight.</li>
         <li><b>Sax On The Roof</b>For that rooftop sax solo.</li>
-        <li><b>Sax In The Corner <em class="pnew">NEW</em></b>Sax in a small club, from the right.</li>
-        <li><b>Chamber Chorus Gtr <em class="pnew">NEW</em></b>Clean chorus guitar in a warm chamber.</li>
+        <li><b>Chamber Chorus Gtr</b>Clean chorus guitar in a warm chamber.</li>
       </ul>
     </div>
     <div class="pcat">
-      <h3><i style="background:#b9a58c" aria-hidden="true"></i>TAPE &amp; LO-FI <span>9</span></h3>
+      <h3><i style="background:#b9a58c" aria-hidden="true"></i>TAPE &amp; LO-FI <span>7</span></h3>
       <ul>
         <li><b>Rewind 1986</b>Heavy VHS. Hit play on a memory.</li>
         <li><b>Worn Tape Memory</b>Played a thousand times. Dropouts.</li>
-        <li><b>Tape Wander</b>Wobbly tape that drifts around.</li>
-        <li><b>Taped Off The TV</b>Recorded off the telly in 1983.</li>
-        <li><b>Late Night Rerun</b>An old film on TV after midnight.</li>
         <li><b>Empty Mall 1989</b>Vaporwave. A mall after closing.</li>
-        <li><b>Beach Walkman</b>Lo-fi tape on cheap headphones.</li>
         <li><b>Clean Tape Glue</b>Just a touch of tape. Try a bus.</li>
-        <li><b>Chamber On Cassette <em class="pnew">NEW</em></b>An echo chamber, bounced to an old tape.</li>
+        <li><b>VHS Rental <em class="pnew">NEW</em></b>The VHS deck: wobbly, boxy, worn out.</li>
+        <li><b>Cassette Four-Track <em class="pnew">NEW</em></b>A bedroom demo: small room, cassette deck.</li>
+        <li><b>Reel Master <em class="pnew">NEW</em></b>The reel-to-reel: weight and sheen, barely any wobble.</li>
       </ul>
     </div>
     <div class="pcat">
-      <h3><i style="background:var(--sand)" aria-hidden="true"></i>MOTION <span>10</span></h3>
+      <h3><i style="background:#8fb7a6" aria-hidden="true"></i>TAPE ONLY <span>5</span></h3>
+      <ul>
+        <li><b>Cassette Deck <em class="pnew">NEW</em></b>No reverb: just your sound on a cassette.</li>
+        <li><b>VHS Camcorder <em class="pnew">NEW</em></b>No reverb: a home video's audio track.</li>
+        <li><b>Reel To Reel Warmth <em class="pnew">NEW</em></b>No reverb: weight and sheen. Try it on a bus.</li>
+        <li><b>Worn Out Tape <em class="pnew">NEW</em></b>No reverb: a tape that's been played to death.</li>
+        <li><b>Old TV Speaker <em class="pnew">NEW</em></b>No reverb: thin, buzzy, through a television.</li>
+      </ul>
+    </div>
+    <div class="pcat">
+      <h3><i style="background:var(--sand)" aria-hidden="true"></i>PANNING <span>3</span></h3>
       <ul>
         <li><b>Night Drive Pan</b>The tail drifts round a still voice.</li>
         <li><b>Ping Pong Palms</b>Bouncing left, right, in time.</li>
-        <li><b>Headlights Sweep</b>Sweeps across like passing cars.</li>
-        <li><b>Neon Flicker</b>A fast stutter on the tail.</li>
         <li><b>Drift Away</b>Slow random wander. Ambient.</li>
-        <li><b>Breathing Hall</b>The room slowly grows and shrinks.</li>
-        <li><b>Swell Every Bar</b>The reverb blooms into each bar.</li>
-        <li><b>Warped Cassette</b>A worn tape that never plays the same.</li>
-        <li><b>Stutter Hall</b>Trance-gate chops on a big tail.</li>
-        <li><b>Pumping Neon</b>Sidechain pump on the tail, every beat.</li>
       </ul>
     </div>
     <div class="pcat">
-      <h3><i style="background:#f3a76c" aria-hidden="true"></i>ROOMS <span>8</span></h3>
+      <h3><i style="background:#f3a76c" aria-hidden="true"></i>ROOMS <span>6</span></h3>
       <ul>
         <li><b>Tiled Bathroom</b>Small, bright and tiled. Shower vocals.</li>
-        <li><b>Outside The Club</b>The party&#39;s on the other side of the wall.</li>
-        <li><b>Under The Bleachers</b>Prom night. The music&#39;s out there.</li>
-        <li><b>Empty Gymnasium</b>Squeaky floors, big hard echo.</li>
+        <li><b>Outside The Club</b>The party's on the other side of the wall.</li>
         <li><b>Concrete Stairwell</b>Hard and ringing. Try it on claps.</li>
-        <li><b>Wood Live Room <em class="pnew">NEW</em></b>Soft wooden walls. Natural on anything.</li>
-        <li><b>Echo Chamber 1984 <em class="pnew">NEW</em></b>A studio echo chamber, like old records.</li>
-        <li><b>Front Row Seat <em class="pnew">NEW</em></b>A hall heard from right by the stage.</li>
+        <li><b>Wood Live Room</b>Soft wooden walls. Natural on anything.</li>
+        <li><b>Echo Chamber 1984</b>A studio echo chamber, like old records.</li>
+        <li><b>Drifting Chamber <em class="pnew">NEW</em></b>MOTION on Drift: a chamber that never sits still.</li>
       </ul>
     </div>
     <div class="pcat">
-      <h3><i style="background:#a184ff" aria-hidden="true"></i>LUSH <span>7</span></h3>
+      <h3><i style="background:#a184ff" aria-hidden="true"></i>LUSH <span>6</span></h3>
       <ul>
         <li><b>Silk Chorus Vocal</b>Dimension chorus: wide, never wobbly.</li>
         <li><b>String Machine Sky</b>Ensemble shimmer on a big hall.</li>
         <li><b>Phase Shift 1987</b>A slow phaser sweep with tape wear.</li>
-        <li><b>Liquid Guitar</b>Chorus and phaser together. Clean gtr.</li>
         <li><b>Piano Lounge</b>Warm chorus on a soft room. Made for keys.</li>
         <li><b>Dream Sequence</b>Nostalgia up, the tail swirls.</li>
-        <li><b>Splash And Shimmer <em class="pnew">NEW</em></b>Full SPLASH plate and chorus. Sheen.</li>
+        <li><b>Tempo Chorus Keys <em class="pnew">NEW</em></b>The chorus locked to your song's tempo (SYNC).</li>
+      </ul>
+    </div>
+    <div class="pcat">
+      <h3><i style="background:#45e6ff" aria-hidden="true"></i>LFO MOVES <span>3</span></h3>
+      <ul>
+        <li><b>Breathing Hall</b>The room slowly grows and shrinks.</li>
+        <li><b>Swell Every Bar</b>The reverb blooms into each bar.</li>
+        <li><b>Pumping Neon</b>Sidechain pump on the tail, every beat.</li>
       </ul>
     </div>
         </div>
@@ -949,8 +978,8 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
           <ul class="specs">
             <li>Windows 10/11 (64-bit): VST3 and standalone app</li>
             <li>macOS 11 or later, Apple Silicon and Intel: AU, VST3 and standalone</li>
-            <li>64 factory presets, unlimited of your own</li>
-            <li>A licence for up to 3 computers, free 1.x updates</li>
+            <li>59 factory presets, unlimited of your own</li>
+            <li>A licence for up to 3 computers, free updates (2.0 included)</li>
             <li>Orbit 3D panner included (free for everyone anyway)</li>
           </ul>
         </div>
@@ -968,7 +997,9 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
         <details><summary>Is there a free trial?</summary><p>Yes. <a href="#try">Download Palm Life</a> and you get the full plug-in for 14 days, with no card and no account. After that it keeps working but drops out for a moment every 45 seconds until you enter a licence key.</p></details>
         <details><summary>Which DAWs work?</summary><p>Any DAW that loads VST3 or, on a Mac, Audio Units: Logic Pro, GarageBand, Ableton Live, FL Studio, Reaper, Cubase, Studio One and Bitwig. There’s also a standalone app if you just want to play through it.</p></details>
         <details><summary>How do I install it?</summary><p>Unzip the download and double-click Palm Life Setup (Windows) or Palm Life Installer (Mac). It puts the plug-in in the right folders for you. If Windows shows a warning, choose More info, then Run anyway. Rescan plug-ins in your DAW, then click REGISTER and paste your key.</p></details>
-        <details><summary>Are updates free?</summary><p>Yes, every 1.x update. Palm Life shows an UPDATE button when one is out: click UPDATE NOW, allow the Windows prompt and restart your DAW. Your licence and presets carry over.</p></details>
+        <details><summary>Are updates free?</summary><p>Yes, and that includes 2.0: if you already own Palm Life, your key works. Palm Life shows an UPDATE button when one is out: click UPDATE NOW, allow the Windows prompt and restart your DAW. Your licence and presets carry over.</p></details>
+        <details><summary>Will 2.0 change how my old projects sound?</summary><p>No. Projects made with 1.x open on the 1.x engine and sound exactly as they did. The ENGINE button in the bottom bar switches a project to the 2.0 engine when you want the cleaner tape, chorus and warmth, and you can switch back.</p></details>
+        <details><summary>Is there a manual?</summary><p>Yes: <a href="manual/">the Palm Life PL-86 manual</a> covers every control, with pictures. Inside the plug-in, click the ? in the help bar for a short tour.</p></details>
         <details><summary>Is there a Mac version?</summary><p>Yes. The same licence works on Windows and Mac. Double-click Palm Life Installer. If your Mac says it can’t verify the developer, open System Settings, then Privacy &amp; Security, and click Open Anyway.</p></details>
         <details><summary>Moving to a new computer?</summary><p>In Palm Life click LICENCE, then DEACTIVATE, and register on the new one. You can also free up computers from your customer portal.</p></details>
         <details><summary>Something not working?</summary><p>Tell NightFin with the <a href="#support">support form</a>: what happened, your computer and DAW, and a screenshot if you can. Problems, questions and ideas are all welcome.</p></details>
@@ -994,7 +1025,7 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
 <footer>
   <div class="wrap">
     <span>DESIGNED &amp; BUILT BY NIGHTFIN</span>
-    <nav aria-label="Footer"><a href="guides/80s-reverb-sound/">THE 80s REVERB GUIDE</a><a href="https://open.spotify.com/artist/6GoEO9hz9h4lw1dHGUgewz" target="_blank" rel="noopener">SPOTIFY</a><a href="#support">SUPPORT</a><a href="https://ko-fi.com/nightfin" target="_blank" rel="noopener">TIP JAR</a><a href="mailto:palmlifesupport@gmail.com">EMAIL</a></nav>
+    <nav aria-label="Footer"><a href="guides/80s-reverb-sound/">THE 80s REVERB GUIDE</a><a href="manual/">MANUAL</a><a href="https://open.spotify.com/artist/6GoEO9hz9h4lw1dHGUgewz" target="_blank" rel="noopener">SPOTIFY</a><a href="#support">SUPPORT</a><a href="https://ko-fi.com/nightfin" target="_blank" rel="noopener">TIP JAR</a><a href="mailto:palmlifesupport@gmail.com">EMAIL</a></nav>
     <p class="legal">Orders are processed by Polar, our online reseller and merchant of record. VST is a trademark of Steinberg Media Technologies GmbH.</p>
   </div>
 </footer>
@@ -1021,19 +1052,19 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
   if ('IntersectionObserver' in window)
     new IntersectionObserver(function (es) { es.forEach(function (e) { e.target.classList.toggle('offscreen', !e.isIntersecting); }); }).observe(hero), document.getElementById('orbit') && new IntersectionObserver(function (es) { es.forEach(function (e) { e.target.classList.toggle('offscreen', !e.isIntersecting); }); }).observe(document.getElementById('orbit'));
 
-  // ---- Looks: the four plug-in themes ----
+  // ---- Looks: the seven plug-in themes ----
   var img = document.getElementById('hero-img');
-  var alts = { studio: 'Studio theme: champagne brushed metal', midnight: 'Midnight theme: dark graphite', sunset: 'Sunset theme: knobs on a navy-to-orange sky', dusk: 'Dusk theme: indigo sky fading to pink' };
+  var alts = { console: 'Console theme: dark panels and glowing knobs', poly: 'Poly theme: a flat-knob 80s synth panel', walnut: 'Walnut theme: wood cheeks and pointer knobs', hifi: 'Hi-Fi theme: brushed silver with spun chrome knobs', fm: 'FM theme: membrane buttons and teal print', beige: 'Beige theme: an early-80s rack unit', neon: 'Neon theme: rubber knobs with lit dots' };
   function look(t) {
-    var base = 'assets/img/pl115-' + t;
+    var base = 'assets/img/pl20-' + t;
     img.srcset = base + '-720.webp 720w, ' + base + '-1040.webp 1040w, ' + base + '-1560.webp 1560w, ' + base + '-1950.webp 1950w';
     img.src = base + '-1040.webp';
-    img.alt = 'The Palm Life plug-in in its ' + alts[t] + '.';
+    img.alt = 'The Palm Life PL-86 plug-in in its ' + alts[t] + '.';
     document.querySelectorAll('[data-t]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.t === t ? 'true' : 'false'); });
     try { localStorage.setItem('palm-theme', t); } catch (e) {}
   }
   document.querySelectorAll('[data-t]').forEach(function (b) { b.addEventListener('click', function () { look(b.dataset.t); }); });
-  try { var saved = localStorage.getItem('palm-theme'); if (saved && alts[saved] && saved !== 'sunset') look(saved); } catch (e) {}
+  try { var saved = localStorage.getItem('palm-theme'); if (saved && alts[saved] && saved !== 'console') look(saved); } catch (e) {}
 
   // ---- The sun hides something ----
   var taps = 0, toast = document.querySelector('.toast'), toastT = 0;
@@ -1102,7 +1133,7 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
     buttons.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
     SEG(nameEl, b.dataset.name);
     noteEl.textContent = b.dataset.note;
-    player.src = 'assets/audio/demos/' + b.dataset.src + '.mp3';
+    player.src = 'assets/audio/demos20/' + b.dataset.src + '.mp3';
     // Keep the same position so you can A/B the presets on the same sound
     player.addEventListener('loadedmetadata', function once() {
       player.removeEventListener('loadedmetadata', once);
@@ -1171,7 +1202,7 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
   }
   function stop() { dry.pause(); wet.pause(); box.classList.remove('playing'); osd(wet.currentTime > 0 ? 'pause' : 'stop'); }
   function play() {
-    if (!started) { dry.src = 'assets/audio/demos/song-dry.mp3'; wet.src = 'assets/audio/demos/song-miami.mp3'; started = true; }
+    if (!started) { dry.src = 'assets/audio/demos20/song-dry.mp3'; wet.src = 'assets/audio/demos20/song-miami.mp3'; started = true; }
     player.pause(); apply();
     wet.currentTime = dry.currentTime;
     Promise.all([dry.play(), wet.play()]).then(function () { box.classList.add('playing'); osd('play'); startFrames(dry); startFrames(wet); }).catch(function () {});
@@ -1194,8 +1225,8 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
     b.addEventListener('click', function () {
       document.querySelectorAll('.sp-list button').forEach(function (o) { o.setAttribute('aria-selected', o === b ? 'true' : 'false'); });
       var n = b.getAttribute('data-sp'), img = document.getElementById('sp-img');
-      img.src = 'assets/img/tune-' + n + '-870.webp';
-      img.srcset = 'assets/img/tune-' + n + '-870.webp 870w, assets/img/tune-' + n + '-1740.webp 1740w';
+      img.src = 'assets/img/tune20-' + n + '-870.webp';
+      img.srcset = 'assets/img/tune20-' + n + '-870.webp 870w, assets/img/tune20-' + n + '-1740.webp 1740w';
       img.alt = 'The TUNE panel for the ' + b.querySelector('b').textContent + ': a picture of the space and its own knobs.';
     });
   });

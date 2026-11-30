@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Palm Life 2.0 manual</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Share+Tech+Mono&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --panel: #1d1c21; --plate: #2a282e; --deep: #131216; --rule: #3e3b44;
+    --ink: #eee8dc; --soft: #a9a297; --amber: #ffb35c; --coral: #ff7a5c; --magenta: #d8508f;
+    --pink: #ee9d95; --green: #8fd9c0; --sand: #e9c46a;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--panel); color: var(--ink); font: 400 17px/1.62 "IBM Plex Sans", system-ui, sans-serif; }
+  a { color: var(--amber); text-underline-offset: 3px; }
+  a:focus-visible, summary:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; }
+
+  .layout { display: grid; grid-template-columns: 250px minmax(0, 1fr); max-width: 1220px; margin: 0 auto; }
+  nav { position: sticky; top: 0; align-self: start; height: 100vh; overflow-y: auto; padding: 34px 18px 34px 26px; border-right: 1px solid var(--rule); }
+  nav .brand { font: 400 15px/1.3 "Michroma", sans-serif; letter-spacing: .12em; }
+  nav .ver { font: 400 13px "Share Tech Mono", monospace; color: var(--amber); margin: 4px 0 22px; }
+  nav ol { list-style: none; margin: 0; padding: 0; }
+  nav li a { display: block; padding: 6px 8px; color: var(--soft); text-decoration: none; font-size: 14.5px; border-left: 2px solid transparent; }
+  nav li a:hover { color: var(--ink); border-left-color: var(--amber); }
+
+  main { padding: 46px 44px 90px; min-width: 0; }
+  .stripe { height: 7px; margin: 0 0 30px; background:
+    linear-gradient(var(--amber), var(--amber)) 0 0 / 100% 1.5px no-repeat,
+    linear-gradient(var(--coral), var(--coral)) 0 3px / 100% 1.5px no-repeat,
+    linear-gradient(var(--magenta), var(--magenta)) 0 6px / 100% 1.5px no-repeat; }
+  h1 { font: 400 34px/1.2 "Michroma", sans-serif; letter-spacing: .1em; margin: 0 0 10px; }
+  .lede { color: var(--soft); max-width: 62ch; margin: 0 0 30px; }
+  h2 { font: 400 20px/1.3 "Michroma", sans-serif; letter-spacing: .08em; margin: 64px 0 14px; padding-top: 14px; border-top: 1px solid var(--rule); }
+  h3 { font: 600 17px/1.4 "IBM Plex Sans", sans-serif; margin: 30px 0 8px; color: var(--amber); }
+  p, ul, ol.steps { max-width: 70ch; }
+  ul { padding-left: 20px; } li { margin: 4px 0; }
+  .k { font: 400 14.5px "Share Tech Mono", monospace; letter-spacing: .04em; background: var(--deep); border: 1px solid var(--rule); border-radius: 3px; padding: 1px 6px; white-space: nowrap; }
+  figure { margin: 22px 0 26px; }
+  figure img { display: block; max-width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--rule); }
+  figure.small img { max-width: 560px; width: 100%; }
+  figcaption { color: var(--soft); font-size: 14.5px; margin-top: 8px; max-width: 70ch; }
+  table { border-collapse: collapse; width: 100%; max-width: 860px; margin: 12px 0 20px; font-size: 15.5px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--rule); }
+  th { font: 400 12.5px "Share Tech Mono", monospace; letter-spacing: .08em; color: var(--soft); text-transform: uppercase; }
+  td:first-child { white-space: nowrap; font: 400 14.5px "Share Tech Mono", monospace; color: var(--ink); padding-right: 22px; }
+  .flow { font: 400 14.5px/1.9 "Share Tech Mono", monospace; background: var(--deep); border: 1px solid var(--rule); border-radius: 6px; padding: 14px 18px; overflow-x: auto; white-space: nowrap; max-width: 860px; }
+  .flow b { color: var(--amber); font-weight: 400; }
+  .note { border-left: 3px solid var(--amber); background: var(--plate); padding: 12px 16px; border-radius: 0 6px 6px 0; max-width: 70ch; margin: 18px 0; }
+  .a { color: var(--pink); } .b { color: var(--green); } .c { color: var(--sand); } .d { color: var(--amber); }
+  footer { margin-top: 70px; padding-top: 18px; border-top: 1px solid var(--rule); color: var(--soft); font-size: 14.5px; }
+
+  @media (max-width: 860px) {
+    .layout { display: block; }
+    nav { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--rule); padding: 22px 20px; }
+    nav ol { columns: 2; }
+    main { padding: 30px 20px 70px; }
+    h1 { font-size: 25px; }
+    td:first-child { white-space: normal; }
+  }
+</style>
+</head>
+<body>
+<div class="layout">
+<nav aria-label="Manual contents">
+  <div class="brand">PALM LIFE</div>
+  <div class="ver">Manual, version 2.0</div>
+  <ol>
+    <li><a href="#start">Quick start</a></li>
+    <li><a href="#screen">The screen</a></li>
+    <li><a href="#simple">SIMPLE view</a></li>
+    <li><a href="#reverb">A: Palm / Reverb</a></li>
+    <li><a href="#tape">B: Age / VHS</a></li>
+    <li><a href="#pan">C: Drift / Auto pan</a></li>
+    <li><a href="#master">D: Master</a></li>
+    <li><a href="#lush">Chorus and phaser</a></li>
+    <li><a href="#lfo">LFOs</a></li>
+    <li><a href="#rewind">Rewind</a></li>
+    <li><a href="#presets">Presets and the dice</a></li>
+    <li><a href="#compare">A/B, slider, undo</a></li>
+    <li><a href="#bar">The bottom bar</a></li>
+    <li><a href="#engine">Engine 2.0 and old projects</a></li>
+    <li><a href="#help">Help and support</a></li>
+  </ol>
+</nav>
+
+<main>
+  <div class="stripe" aria-hidden="true"></div>
+  <h1>Palm Life PL-86</h1>
+  <p class="lede">Manual for version 2.0. The PL-86 is an 80s reverb with a tape deck, an auto-panner, chorus and phaser built in. This manual covers every control. If you only read one section, read Quick start.</p>
+
+  <h2 id="start">Quick start</h2>
+  <ol class="steps">
+    <li><strong>Install.</strong> Run the installer, or copy <span class="k">Palm Life.vst3</span> into your VST3 folder (Windows: <span class="k">C:\Program Files\Common Files\VST3</span>). On a Mac there is an AU as well. Rescan plug-ins in your DAW if it doesn't appear. It's listed under NightFin.</li>
+    <li><strong>Put it on a track</strong> or on a send. The first time it opens, a short tour points at each part of the screen. Click <span class="k">?</span> in the help bar to see it again.</li>
+    <li><strong>Pick a preset.</strong> Click the display, or use <span class="k">&lt;</span> and <span class="k">&gt;</span>. The Start Here folder is the place to begin.</li>
+    <li><strong>Set how much.</strong> <span class="k">AMOUNT</span> in section A is how much reverb you hear. On a send, set <span class="k">MIX</span> in Master to 100%.</li>
+    <li><strong>Want fewer controls?</strong> Press <span class="k">SIMPLE</span> in the bottom bar.</li>
+  </ol>
+  <p>Point at any control and the help bar says what it does. Right-click a knob for the full story and MIDI learn. Double-click a knob to reset it.</p>
+
+  <h2 id="screen">The screen</h2>
+  <figure><img src="img/full.jpg" alt="Palm Life in the FULL view with the Console theme" width="1300" height="913">
+    <figcaption>FULL view. Four lettered sections, the display and presets at the top, the help bar and settings at the bottom.</figcaption></figure>
+  <p>Your sound runs through the sections in order:</p>
+  <div class="flow">Your sound &rarr; <b>A</b> reverb &rarr; <b>B</b> tape &rarr; <b>C</b> auto pan &rarr; <b>D</b> master &rarr; out</div>
+  <p>Each of A, B and C has an <span class="k">ON</span> switch, a padlock and a small dice on its header. The padlock keeps that section as it is when you change preset or roll the dice.</p>
+  <p>The display shows the preset name, or the exact value of whatever you just touched. Under it, small lights show what is active (SYNC, DUCK, LUSH and so on).</p>
+
+  <h2 id="simple">SIMPLE view</h2>
+  <figure><img src="img/simple.jpg" alt="Palm Life in the SIMPLE view" width="1300" height="913">
+    <figcaption>SIMPLE view: the essentials, big, with a few plain words under each knob.</figcaption></figure>
+  <p>SIMPLE shows the controls that matter most and hides the rest. Nothing is switched off: it is the same sound, with fewer things on screen.</p>
+  <ul>
+    <li><strong>1 Sound.</strong> Pick a room with the type buttons, then shape it with the knobs.</li>
+    <li><strong>2 Nostalgia.</strong> One knob that makes everything older and warmer.</li>
+    <li><strong>3 Your space.</strong> A picture of the room, the tape, and meters showing what the sound is doing.</li>
+    <li><strong>4 Extras.</strong> Chorus, phaser and gate switches. <span class="k">MORE CONTROLS</span> opens the chorus and phaser page.</li>
+  </ul>
+  <p>Press <span class="k">FULL</span> in the bottom bar to go back.</p>
+
+  <h2 id="reverb"><span class="a">A</span> &nbsp;Palm / Reverb</h2>
+  <table>
+    <tr><th>Knob</th><th>What it does</th></tr>
+    <tr><td>SIZE</td><td>How big the space is.</td></tr>
+    <tr><td>DECAY</td><td>How long the tail rings, from 0.3 to 20 seconds.</td></tr>
+    <tr><td>DAMPING</td><td>How much sooner the treble dies than the bass. Higher is darker and warmer.</td></tr>
+    <tr><td>SHIMMER</td><td>How much the tail moves. MOTION (in TUNE) sets how it moves.</td></tr>
+    <tr><td>PRE-DELAY</td><td>A gap before the reverb starts. It keeps vocals and drums clear. It can lock to tempo (see Master).</td></tr>
+    <tr><td>WIDTH</td><td>Mono to wide stereo.</td></tr>
+    <tr><td>AMOUNT</td><td>How much reverb is mixed in with your sound.</td></tr>
+    <tr><td>DUCK</td><td>Turns the reverb down while you play, so it blooms in the gaps.</td></tr>
+    <tr><td>GATE</td><td>Cuts the tail off sharply: the big 80s gated snare. Off at zero.</td></tr>
+  </table>
+
+  <h3>Type</h3>
+  <table>
+    <tr><th>Type</th><th>Sound</th></tr>
+    <tr><td>Classic</td><td>Palm Life's original 80s digital reverb: bright first echoes, then a chorus-y tail.</td></tr>
+    <tr><td>Hall</td><td>A big concert hall: soft distant reflections, a slow silky bloom, warm lows.</td></tr>
+    <tr><td>Plate</td><td>A studio plate: instantly dense, bright and shimmering. The classic vocal and snare sound.</td></tr>
+    <tr><td>Room</td><td>A real room: strong wall reflections and a short natural tail.</td></tr>
+    <tr><td>Chamber</td><td>An echo chamber: dense, warm, between a room and a hall.</td></tr>
+    <tr><td>Reverse</td><td>The sound played backwards into itself: it swells up, then stops. The 80s reverse-snare and vocal-swell trick.</td></tr>
+  </table>
+  <p>In Reverse, SIZE and DECAY set how long the swell takes (up to about 2.4 seconds). Its TUNE knobs are SWELL (steady to sudden), SMOOTH and REPEATS, which sends the swell round again.</p>
+
+  <h3>Era</h3>
+  <p>Runs the reverb through the converters of an early digital reverb. Only the reverb changes, not your dry sound.</p>
+  <table>
+    <tr><th>Era</th><th>Sound</th></tr>
+    <tr><td>Modern</td><td>Clean.</td></tr>
+    <tr><td>1987</td><td>16-bit, with a softer top.</td></tr>
+    <tr><td>1983</td><td>12-bit, darker, with a faint grain as the tail fades.</td></tr>
+    <tr><td>1979</td><td>The oldest, darkest and noisiest.</td></tr>
+  </table>
+
+  <h3>TUNE</h3>
+  <figure><img src="img/tune.jpg" alt="The TUNE page" width="1088" height="538">
+    <figcaption>TUNE: each reverb type's own knobs, a picture of the space, and MOTION at the top.</figcaption></figure>
+  <p>TUNE has three knobs that belong to the type you picked (six types, each with its own picture), such as how hard the walls are or how slowly a hall blooms. In the Hall, Room and Chamber you can drag yourself (or the mic) around the picture to change where you listen from. Double-click to go back to the middle.</p>
+  <p><strong>MOTION</strong> sets how the tail moves. SHIMMER sets how much.</p>
+  <table>
+    <tr><th>Motion</th><th>Sound</th></tr>
+    <tr><td>Lush</td><td>A gentle sway, the way each type was voiced.</td></tr>
+    <tr><td>Drift</td><td>The tail wanders at random, like worn old hardware, and never repeats.</td></tr>
+    <tr><td>Chorus</td><td>A deeper, faster, regular sway: the big shimmering 80s chorus-verb.</td></tr>
+  </table>
+
+  <h3>VIEW</h3>
+  <figure><img src="img/view.jpg" alt="The reverb VIEW page" width="1150" height="750">
+    <figcaption>VIEW: how long each part of the sound rings (top), and one hit over time (bottom).</figcaption></figure>
+  <ul>
+    <li><strong>Top graph.</strong> Bass is on the left, treble on the right. The white line is the reverb now; the glow behind it is what is still ringing. The coloured line shows how long each part rings (scale on the right).</li>
+    <li><strong>Drag the dots.</strong> DECAY moves up and down. DAMPING pulls the treble down. LOW CUT and HIGH CUT slide sideways along the top.</li>
+    <li><strong>Bottom strip.</strong> One hit through the reverb: your sound, the gap, the first echoes off the walls, then the tail fading.</li>
+  </ul>
+
+  <h3>GATE</h3>
+  <figure class="small"><img src="img/gate.jpg" alt="The GATE page" width="700" height="412"></figure>
+  <p>Threshold, hold and release, with a live picture of your sound and when the gate opens and shuts. Turn HOLD up from Off to switch the gate on.</p>
+
+  <h2 id="tape"><span class="b">B</span> &nbsp;Age / VHS</h2>
+  <table>
+    <tr><th>Knob</th><th>What it does</th></tr>
+    <tr><td>WOW</td><td>Slow pitch drift, like warped tape.</td></tr>
+    <tr><td>FLUTTER</td><td>Fast pitch wobble, like an unsteady tape transport.</td></tr>
+    <tr><td>WARMTH</td><td>Tape saturation: a gentle thickening low down, obvious drive at the top.</td></tr>
+    <tr><td>HISS</td><td>Tape noise. The Hiss box picks the kind: Tape, VHS or TV.</td></tr>
+    <tr><td>FADE</td><td>Narrows the frequency range for an older, cheaper tape.</td></tr>
+    <tr><td>OUTPUT</td><td>Final volume.</td></tr>
+  </table>
+  <p>The box on the right chooses <strong>Age everything</strong> or <strong>Age reverb only</strong>, which leaves your dry sound clean.</p>
+  <p>The cassette turns while sound passes through. In a DAW its counter shows where your song is, in seconds, so it goes back to 000 when you go back to the start.</p>
+
+  <h3>Machine</h3>
+  <table>
+    <tr><th>Machine</th><th>Sound</th></tr>
+    <tr><td>Original</td><td>Palm Life's tape as it has always been.</td></tr>
+    <tr><td>Cassette</td><td>Gritty, a dull top, always flutters, bright hiss.</td></tr>
+    <tr><td>VHS</td><td>Thin and boxy, always wows.</td></tr>
+    <tr><td>Reel</td><td>The cleanest: deep lows, steady, quiet hiss.</td></tr>
+  </table>
+  <p>The differences are clearest on full, bright sounds with WOW, WARMTH and FADE turned up.</p>
+
+  <h3>TAPE</h3>
+  <figure class="small"><img src="img/tape.jpg" alt="The TAPE page" width="538" height="230"></figure>
+  <p>Shape the tape: how fast and how wandering the wow is, how fast the flutter wobbles, and how dark or bright the hiss is.</p>
+  <p><strong>TAPE ONLY</strong> (top right of this page) switches the reverb off and puts the tape on your whole sound, so Palm Life works as a tape deck by itself. Press it again to get the reverb back. The Tape Only preset folder has five sounds made this way.</p>
+
+  <h2 id="pan"><span class="c">C</span> &nbsp;Drift / Auto pan</h2>
+  <table>
+    <tr><th>Control</th><th>What it does</th></tr>
+    <tr><td>RATE</td><td>Speed of the left-right movement, 0.05 to 10 Hz.</td></tr>
+    <tr><td>DEPTH</td><td>How far it swings. Zero is off.</td></tr>
+    <tr><td>SYNC + NOTE</td><td>Locks the movement to your song's tempo.</td></tr>
+    <tr><td>SHAPE</td><td>Sine (smooth), Triangle (steady), Square (ping-pong), Random (wandering).</td></tr>
+    <tr><td>TARGET</td><td>Pan everything, or pan the reverb only so the dry sound stays in the middle.</td></tr>
+  </table>
+  <p>The L-R meter shows where the sound is right now.</p>
+
+  <h2 id="master"><span class="d">D</span> &nbsp;Master</h2>
+  <ul>
+    <li><strong>NOSTALGIA.</strong> One knob from clean to a lush, worn old memory. It adds a soft ensemble chorus, shimmer, a bigger and wider reverb, wobble, warmth and hiss on top of your settings.</li>
+    <li><strong>MIX.</strong> The whole effect against your untouched sound. Its padlock is on by default, so MIX stays put when you change preset.</li>
+    <li><strong>LOW CUT and HIGH CUT.</strong> Tidy the tail. The box below chooses the tail only, or the whole sound (good for "through the wall" rooms).</li>
+    <li><strong>PRE-DELAY SYNC.</strong> Locks the pre-delay to tempo, as a note length.</li>
+    <li><strong>DUCK LISTENS TO.</strong> What the Duck knob follows: this track, or another one sent to Palm Life's sidechain input.</li>
+  </ul>
+
+  <h2 id="lush">Chorus and phaser</h2>
+  <figure><img src="img/lush.jpg" alt="The chorus and phaser page" width="1300" height="913">
+    <figcaption>Opened with CHORUS / PHASER at the top left.</figcaption></figure>
+  <ul>
+    <li><strong>Chorus.</strong> Three modes: Chorus (classic 80s), Dimension (wide and subtle, no wobble) and Ensemble (string-machine shimmer). RATE, DEPTH and MIX.</li>
+    <li><strong>Phaser.</strong> A slow, liquid sweep. RATE, DEPTH, FEEDBACK and MIX.</li>
+    <li><strong>SYNC.</strong> Locks either one to your song's tempo. When it is on, a note box replaces RATE and sets how long one sway or sweep takes (T is triplet, D is dotted).</li>
+    <li><strong>Target.</strong> Put chorus and phaser on everything, or only on the reverb tail.</li>
+  </ul>
+  <p>While either is on, a soft colour breathes round the edge of the window in time with it.</p>
+
+  <h2 id="lfo">LFOs</h2>
+  <figure><img src="img/lfo.jpg" alt="The LFO page" width="1300" height="913">
+    <figcaption>Opened with LFO at the top left.</figcaption></figure>
+  <p>Two LFOs that can move any knob, plus a live spectrum. To connect one, drag its grip onto a knob, or pick the knob from its target box.</p>
+  <ul>
+    <li><strong>Shape.</strong> Built-in shapes, or draw your own. Snap places points on a grid.</li>
+    <li><strong>Sync.</strong> On: locked to tempo and bar position. Off: set the speed in Hz.</li>
+    <li><strong>Depth.</strong> How far it moves the knob. Negative turns the movement upside down.</li>
+  </ul>
+
+  <h2 id="rewind">Rewind</h2>
+  <p>Hold <span class="k">&lt;&lt; REWIND</span>: the tape brakes and spins backwards. Let go and it drops back in. You can automate it in your DAW.</p>
+
+  <h2 id="presets">Presets and the dice</h2>
+  <figure><img src="img/browser.jpg" alt="The preset list" width="1300" height="913">
+    <figcaption>The preset list: folders on the left, PREVIEW, IMPORT and MY FOLDER along the top.</figcaption></figure>
+  <ul>
+    <li><strong>Browse.</strong> Click the display or <span class="k">PRESETS</span>. There are 59 factory presets in folders by use. The ones marked NEW were made for 2.0. Click the star next to a preset to add it to Favourites.</li>
+    <li><strong>Preview.</strong> <span class="k">PREVIEW</span> plays a short built-in loop through Palm Life, so you can hear each preset without setting up a track. It stops when you close the list.</li>
+    <li><strong>Step.</strong> <span class="k">&lt;</span> and <span class="k">&gt;</span> move through whatever the list is showing.</li>
+    <li><strong>Save your own.</strong> <span class="k">SAVE</span> stores the current sound under My Presets.</li>
+    <li><strong>Rename, export, delete.</strong> Right-click one of your own presets in the list. Export saves a copy you can send to someone; Delete sends it to the Recycle Bin.</li>
+    <li><strong>Import.</strong> <span class="k">IMPORT</span> brings in a <span class="k">.palmpreset</span> file, or drop the file onto the list. <span class="k">MY FOLDER</span> opens the folder your presets are kept in (<span class="k">Documents\Palm Life\Presets</span>).</li>
+    <li><strong>Your starting sound.</strong> Right-click any preset and tick <em>Open new Palm Lifes on this sound</em>. It gets a START tag, and every new Palm Life opens on it. Untick it to go back to the usual start.</li>
+    <li><strong>Dice.</strong> Click for a new sound in every section that isn't locked. Shift-click for a small nudge. Right-click for the locks. The small dice on a section header rolls only that section.</li>
+  </ul>
+  <div class="note">Your saved projects don't depend on presets or on your starting sound. A project stores its own settings, so changing or deleting a preset never changes a song.</div>
+
+  <h2 id="compare">A/B, the slider and undo</h2>
+  <ul>
+    <li><strong>A and B.</strong> Two settings to compare. Tweak, flip to B and back to hear the difference. The first time, B starts as a copy of A. <span class="k">COPY</span> copies the one you're on to the other. The preset each side holds is named under the slider.</li>
+    <li><strong>The slider.</strong> Under A and B. Slide between the two: knobs glide, switches and menus change over half-way. It never changes what is stored in A or B, and pressing A or B jumps straight back to either.</li>
+    <li><strong>UNDO and REDO.</strong> Step back and forward through your changes.</li>
+  </ul>
+
+  <h2 id="bar">The bottom bar</h2>
+  <table>
+    <tr><th>Control</th><th>What it does</th></tr>
+    <tr><td>SIMPLE / FULL</td><td>Switch between the two views.</td></tr>
+    <tr><td>ENGINE</td><td>Lit on the 2.0 engine. See the next section.</td></tr>
+    <tr><td>THEME</td><td>Seven looks: Console, Poly, Walnut, Hi-Fi, FM, Beige, Neon. Applies to every Palm Life you open.</td></tr>
+    <tr><td>SIZE</td><td>Make the window bigger or smaller (75% to 200%). Remembered.</td></tr>
+    <tr><td>STOP TAIL</td><td>Silences whatever is still ringing, at once: a long tail, a frozen reverb, a Reverse swell. Your settings stay as they are.</td></tr>
+    <tr><td>CPU</td><td>How much of the processor Palm Life is using.</td></tr>
+  </table>
+  <figure><img src="img/themes.jpg" alt="Six of the seven themes" width="1970" height="922">
+    <figcaption>Poly, Walnut, Hi-Fi (top) and FM, Beige, Neon (bottom). Console is shown everywhere else in this manual.</figcaption></figure>
+  <p><strong>Output safety.</strong> On the 2.0 engine, Palm Life catches peaks just before they would clip. The SAFE light on the display shows when it is working. Sound below that level is left exactly as it is.</p>
+
+  <p><strong>Bypass and exports.</strong> When your DAW bypasses Palm Life with the plug-in's own bypass, the tail rings out instead of being cut and the dry sound stays in time. Palm Life also tells the DAW how long its tail really is, so exports and freezes include all of it. (Some DAWs, Ableton Live included, switch a device off by stopping it, which cuts the tail.)</p>
+
+  <h2 id="engine">Engine 2.0 and old projects</h2>
+  <p>Palm Life 2.0 has a new sound engine: cleaner tape, chorus and warmth, and a smoother Classic reverb. ERA, MOTION and MACHINE need it.</p>
+  <ul>
+    <li><strong>New instances</strong> use the 2.0 engine.</li>
+    <li><strong>Projects made with 1.x</strong> open on the 1.x engine and sound exactly as they did. The ENGINE button reads <span class="k">ENGINE 1.X - UPGRADE</span>.</li>
+    <li><strong>To switch,</strong> click ENGINE. Your choice is saved with the project, and you can switch back.</li>
+  </ul>
+
+  <h2 id="help">Help and support</h2>
+  <ul>
+    <li>Point at anything and the help bar explains it.</li>
+    <li>Click <span class="k">?</span> for the tour.</li>
+    <li>Right-click a knob for its card: what it does, a box to type an exact value, your own range for the knob, and MIDI learn.</li>
+    <li>Hold Shift or Ctrl while dragging a knob for fine adjustment. Double-click to reset.</li>
+    <li>MIDI learn listens for a knob, slider or mod wheel on your controller, and your DAW has to send that MIDI to Palm Life. In Ableton Live, either route a MIDI track to Palm Life with its MIDI To box, or use Live's own MIDI map (Ctrl+M) on the knob.</li>
+    <li>Can't hear ERA, MOTION or MACHINE? Check ENGINE is lit.</li>
+    <li>Plug-in missing in your DAW? Rescan plug-ins, and check the VST3 file is in the folder above.</li>
+  </ul>
+  <p>Still stuck: palmlifesupport@gmail.com</p>
+
+  <footer>Palm Life PL-86 is designed and built by NightFin. nightfinaudio.com</footer>
+</main>
+</div>
+</body>
+</html>
