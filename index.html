@@ -57,7 +57,7 @@
    "offers": [
     {
      "@type": "Offer",
-     "price": "5.00",
+     "price": "9.99",
      "priceCurrency": "GBP",
      "availability": "https://schema.org/InStock",
      "url": "https://buy.polar.sh/polar_cl_Z6hWW8wcBNTjCknXiNJwFevRMqq932W9D2WHH42jSv4",
@@ -67,7 +67,7 @@
     },
     {
      "@type": "Offer",
-     "price": "6.49",
+     "price": "12.99",
      "priceCurrency": "USD",
      "availability": "https://schema.org/InStock",
      "url": "https://buy.polar.sh/polar_cl_Z6hWW8wcBNTjCknXiNJwFevRMqq932W9D2WHH42jSv4",
@@ -475,7 +475,7 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
     <nav aria-label="Main">
       <a href="#watch">WATCH</a><a href="#listen">LISTEN</a><a href="#spaces">SPACES</a><a href="#inside">INSIDE</a><a href="#free">FREE</a><a href="#presets">PRESETS</a><a href="#nightfin">NIGHTFIN</a><a href="#faq">FAQ</a><a href="#support">SUPPORT</a><a class="nav-tip" href="https://ko-fi.com/nightfin" target="_blank" rel="noopener">TIP JAR</a>
     </nav>
-    <a class="buy" href="https://buy.polar.sh/polar_cl_Z6hWW8wcBNTjCknXiNJwFevRMqq932W9D2WHH42jSv4">Buy<span class="hide-sm"> <span class="price-now">from £5 / $6.49</span></span></a>
+    <a class="buy" href="https://buy.polar.sh/polar_cl_Z6hWW8wcBNTjCknXiNJwFevRMqq932W9D2WHH42jSv4">Buy<span class="hide-sm"> <span class="price-now">from £9.99 / $12.99</span></span></a>
   </div>
 </header>
 
@@ -489,7 +489,7 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
       <p class="lead">The sound of NightFin's records, in a plug-in: lush 80s halls, worn videotape and slow stereo drift.</p>
       <div class="ctas">
         <a class="btn solid trial-link" href="#try">Try free for 14 days</a>
-        <a class="btn ghost" href="https://buy.polar.sh/polar_cl_Z6hWW8wcBNTjCknXiNJwFevRMqq932W9D2WHH42jSv4">Buy · <span class="price-now">from £5 / $6.49</span></a>
+        <a class="btn ghost" href="https://buy.polar.sh/polar_cl_Z6hWW8wcBNTjCknXiNJwFevRMqq932W9D2WHH42jSv4">Buy · <span class="price-now">from £9.99 / $12.99</span></a>
       </div>
     </div>
 
@@ -981,8 +981,8 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
         </div>
         <div class="panel paybox">
           <p class="k">PAY WHAT YOU WANT</p>
-          <p class="amount price-main">From £5</p>
-          <p class="alt-price price-alt">Suggested £9.99. From $6.49 in the US.</p>
+          <p class="amount price-main">From £9.99</p>
+          <p class="alt-price price-alt">Suggested £14.99. From $12.99 in the US.</p>
           <a class="btn solid" href="https://buy.polar.sh/polar_cl_Z6hWW8wcBNTjCknXiNJwFevRMqq932W9D2WHH42jSv4">Buy Palm Life</a>
           <p class="small" style="margin-top:14px">You choose the amount at checkout. Secure checkout by Polar. VAT handled at checkout. Try it free first: there are no refunds. Already trying it? Your key unlocks the copy you have.</p>
           <ul class="specs">
@@ -1041,7 +1041,7 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
 </footer>
 <div class="stickybar">
   <a class="btn solid trial-link" href="#try">Try free</a>
-  <a class="btn ghost" href="https://buy.polar.sh/polar_cl_Z6hWW8wcBNTjCknXiNJwFevRMqq932W9D2WHH42jSv4">Buy <span class="price-now">from £5 / $6.49</span></a>
+  <a class="btn ghost" href="https://buy.polar.sh/polar_cl_Z6hWW8wcBNTjCknXiNJwFevRMqq932W9D2WHH42jSv4">Buy <span class="price-now">from £9.99 / $12.99</span></a>
 </div>
 
 <script>
@@ -1286,7 +1286,7 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
   var us = false;
   try { us = /^America\//.test(Intl.DateTimeFormat().resolvedOptions().timeZone) && /-US$/i.test(navigator.language || ''); } catch (e) {}
   // Pay what you want: a minimum, with a suggested price
-  var gbp = '£5', usd = '$6.49', gbpSug = '£9.99', usdSug = '$12.99';
+  var gbp = '£9.99', usd = '$12.99', gbpSug = '£14.99', usdSug = '$19.99';
   var both = 'from ' + (us ? usd + ' / ' + gbp : gbp + ' / ' + usd);
   document.querySelectorAll('.price-now').forEach(function (e) { e.textContent = both; });
   document.querySelectorAll('.price-main').forEach(function (e) { e.textContent = 'From ' + (us ? usd : gbp); });
