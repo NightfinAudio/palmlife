@@ -176,7 +176,7 @@ img, video { max-width: 100%; }
 .top nav a { color: #cbc4d8; } .top nav a:hover { color: #fff; }
 .top .buy { margin-left: auto; font: 600 14px var(--body); background: var(--sun); color: #1a0e08; padding: 10px 18px; border-radius: 999px; white-space: nowrap; }
 .top .buy:hover { color: #1a0e08; background: var(--sun-2); }
-@media (max-width: 1240px) { .top nav { gap: 16px; font-size: 19px; } }
+@media (max-width: 1340px) { .top nav { gap: 14px; font-size: 19px; } }
 @media (max-width: 1180px) { .top nav { display: none; } }
 .top nav { flex-wrap: nowrap; white-space: nowrap; }
 
@@ -380,6 +380,7 @@ img, video { max-width: 100%; }
 .top nav a.nav-tip { color: var(--sun); }
 .brand { flex-shrink: 0; white-space: nowrap; }
 @media (max-width: 1500px) { .top nav { gap: 15px; font-size: 19px; } }
+@media (max-width: 1340px) { .top nav { gap: 11px; font-size: 18px; } }
 
 .simple116 { margin-top: 64px; display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr); gap: 40px; align-items: center; }
 .simple116 h3 { margin: 0; font: 600 clamp(24px, 2.4vw, 32px)/1.15 var(--display); color: #fff; letter-spacing: -.01em; }
@@ -396,6 +397,8 @@ img, video { max-width: 100%; }
 .why h3 { margin: 0 0 10px; font: 600 20px/1.3 var(--display); color: #fff; }
 .why p { margin: 0 0 12px; color: #cfc8dc; line-height: 1.6; }
 .why a { color: var(--vfd); }
+.manual-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; margin: 18px 0 26px; }
+.manual-cta span { color: #a59dba; font-size: 15px; }
 /* presets */
 .presets-box { margin-top: 36px; border: 1px solid var(--line); border-radius: 18px; background: var(--card); }
 .presets-box summary { cursor: pointer; list-style: none; padding: 22px 26px; display: flex; justify-content: space-between; align-items: center; font: 600 18px var(--display); color: #fff; }
@@ -473,7 +476,7 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
   <div class="wrap">
     <a class="brand" href="#top"><img src="assets/img/nightfin-mark.svg" width="38" height="19" alt=""><span>PALM LIFE</span><small>BY NIGHTFIN</small></a>
     <nav aria-label="Main">
-      <a href="#watch">WATCH</a><a href="#listen">LISTEN</a><a href="#spaces">SPACES</a><a href="#inside">INSIDE</a><a href="#free">FREE</a><a href="#presets">PRESETS</a><a href="#nightfin">NIGHTFIN</a><a href="#faq">FAQ</a><a href="#support">SUPPORT</a><a class="nav-tip" href="https://ko-fi.com/nightfin" target="_blank" rel="noopener">TIP JAR</a>
+      <a href="#watch">WATCH</a><a href="#listen">LISTEN</a><a href="#spaces">SPACES</a><a href="#inside">INSIDE</a><a href="#free">FREE</a><a href="#presets">PRESETS</a><a href="#nightfin">NIGHTFIN</a><a href="manual/">MANUAL</a><a href="#faq">FAQ</a><a href="#support">SUPPORT</a><a class="nav-tip" href="https://ko-fi.com/nightfin" target="_blank" rel="noopener">TIP JAR</a>
     </nav>
     <a class="buy" href="https://buy.polar.sh/polar_cl_Z6hWW8wcBNTjCknXiNJwFevRMqq932W9D2WHH42jSv4">Buy<span class="hide-sm"> <span class="price-now">from £9.99 / $12.99</span></span></a>
   </div>
@@ -978,6 +981,7 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
             <a class="btn ghost dl-mac" href="https://raw.githubusercontent.com/NightfinAudio/palm-life-updates/main/builds/PalmLife-2.0.0-Mac.zip">Download for Mac</a>
           </div>
           <p class="small" style="margin-top:14px"><span class="dl-version">Version 2.0.0</span> · about 20 MB · no card, no account · includes Orbit and NightRoll, free for good</p>
+          <p class="small" style="margin-top:10px">New to it? <a href="manual/">Read the manual</a>, or click the ? inside the plug-in for a quick tour.</p>
         </div>
         <div class="panel paybox">
           <p class="k">PAY WHAT YOU WANT</p>
@@ -1023,6 +1027,7 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
       <p class="ch-k">SUPPORT</p>
       <h2 id="support-title">Something not right? Tell NightFin.</h2>
       <p class="intro">Something not working, a question about your licence, or an idea for Palm Life or Orbit? It goes straight to NightFin.</p>
+      <p class="manual-cta"><a class="btn ghost" href="manual/">Read the manual</a><span>Every control explained, with pictures. Worth a look before you write in.</span></p>
       <div class="support-form">
         <iframe data-tally-src="https://tally.so/embed/X50qlL?alignLeft=1&amp;hideTitle=1&amp;dynamicHeight=1&amp;source=website" loading="lazy" width="100%" height="900" title="Palm Life support form"></iframe>
         <noscript><p><a href="https://tally.so/r/X50qlL?source=website">Open the support form</a></p></noscript>
