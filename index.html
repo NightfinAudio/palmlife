@@ -518,7 +518,7 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
         <button class="hear-play" type="button" aria-label="Play the before and after"><span class="ic" aria-hidden="true"></span></button>
         <div class="hear-text">
           <p class="k">HEAR THE DIFFERENCE</p>
-          <p class="t">When We're Alone <span>· NightFin · preset Miami Nights</span></p>
+          <p class="t">When We're Alone <span>· NightFin · Miami Nights, set light for a full mix</span></p>
         </div>
         <div class="hear-switch" role="radiogroup" aria-label="Switch between the dry mix and Palm Life">
           <button type="button" role="radio" aria-checked="false" data-v="dry">DRY</button>
@@ -1212,7 +1212,7 @@ footer .legal { flex: 1 1 100%; margin: 0; font: 13px var(--body); color: #5f596
   }
   function stop() { dry.pause(); wet.pause(); box.classList.remove('playing'); osd(wet.currentTime > 0 ? 'pause' : 'stop'); }
   function play() {
-    if (!started) { dry.src = 'assets/audio/demos20/song-dry.mp3'; wet.src = 'assets/audio/demos20/song-miami.mp3'; started = true; }
+    if (!started) { dry.src = 'assets/audio/demos20/song-dry.mp3'; wet.src = 'assets/audio/demos20/hero-palm.mp3'; started = true; }
     player.pause(); apply();
     wet.currentTime = dry.currentTime;
     Promise.all([dry.play(), wet.play()]).then(function () { box.classList.add('playing'); osd('play'); startFrames(dry); startFrames(wet); }).catch(function () {});
